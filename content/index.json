@@ -1,0 +1,1170 @@
+[
+  {
+    "slug": "ai",
+    "title": "AI и агенты",
+    "file": "ai/index.md",
+    "children": [
+      {
+        "slug": "mcp",
+        "title": "MCP (Model Context Protocol)",
+        "file": "ai/mcp/index.md",
+        "children": [
+          {
+            "slug": "mcp-why",
+            "title": "Зачем нужен MCP",
+            "file": "ai/mcp/why.md",
+            "children": []
+          },
+          {
+            "slug": "mcp-ecosystem",
+            "title": "Экосистема MCP",
+            "file": "ai/mcp/ecosystem.md",
+            "children": []
+          },
+          {
+            "slug": "mcp-architecture",
+            "title": "Архитектура MCP",
+            "file": "ai/mcp/architecture.md",
+            "children": []
+          },
+          {
+            "slug": "mcp-server-concepts",
+            "title": "Server concepts",
+            "file": "ai/mcp/server-concepts.md",
+            "children": []
+          },
+          {
+            "slug": "mcp-client-concepts",
+            "title": "Client concepts",
+            "file": "ai/mcp/client-concepts.md",
+            "children": []
+          }
+        ]
+      },
+      {
+        "slug": "ai-agents",
+        "title": "AI Agents for Beginners (Microsoft)",
+        "file": "ai/ai-agents/index.md",
+        "children": [
+          {
+            "title": "Основы LLM и tool calling",
+            "slug": "ai-agents-basics",
+            "file": "ai/ai-agents/chapters/01-basics.md"
+          },
+          {
+            "title": "Паттерны агентов",
+            "slug": "ai-agents-patterns",
+            "file": "ai/ai-agents/chapters/02-patterns.md"
+          },
+          {
+            "title": "RAG и инструменты",
+            "slug": "ai-agents-rag-tools",
+            "file": "ai/ai-agents/chapters/03-rag-tools.md"
+          },
+          {
+            "title": "Продакшен и безопасность",
+            "slug": "ai-agents-production-safety",
+            "file": "ai/ai-agents/chapters/04-production-safety.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "ai-agents-interview",
+            "file": "ai/ai-agents/chapters/05-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "pytorch",
+        "title": "PyTorch",
+        "file": "ai/pytorch/index.md",
+        "children": [
+          {
+            "title": "Тензоры и autograd",
+            "slug": "pytorch-tensors-autograd",
+            "file": "ai/pytorch/chapters/01-tensors-autograd.md"
+          },
+          {
+            "title": "Цикл обучения",
+            "slug": "pytorch-training",
+            "file": "ai/pytorch/chapters/02-training.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "pytorch-interview",
+            "file": "ai/pytorch/chapters/03-interview.md"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cloud",
+    "title": "Cloud",
+    "file": "cloud/index.md",
+    "children": [
+      {
+        "slug": "aws-cloud-practitioner",
+        "title": "AWS Cloud Practitioner Essentials",
+        "file": "cloud/aws/index.md",
+        "children": [
+          {
+            "title": "IAM, регионы, базовые сервисы",
+            "slug": "aws-iam-basics",
+            "file": "cloud/aws/chapters/01-iam-basics.md"
+          },
+          {
+            "title": "Сеть, compute, storage",
+            "slug": "aws-network-compute-storage",
+            "file": "cloud/aws/chapters/02-network-compute-storage.md"
+          },
+          {
+            "title": "БД, serverless, мониторинг, IaC",
+            "slug": "aws-services-operations",
+            "file": "cloud/aws/chapters/03-services-operations.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "aws-interview",
+            "file": "cloud/aws/chapters/04-interview.md"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "devops",
+    "title": "DevOps и инфраструктура",
+    "file": "devops/index.md",
+    "children": [
+      {
+        "slug": "linux",
+        "title": "Linux",
+        "file": "devops/linux/index.md",
+        "children": [
+          {
+            "title": "Файловая система и права",
+            "slug": "linux-filesystem-permissions",
+            "file": "devops/linux/chapters/01-filesystem-permissions.md"
+          },
+          {
+            "title": "Процессы и systemd",
+            "slug": "linux-processes-systemd",
+            "file": "devops/linux/chapters/02-processes-systemd.md"
+          },
+          {
+            "title": "Сеть и диагностика",
+            "slug": "linux-networking-troubleshooting",
+            "file": "devops/linux/chapters/03-networking-troubleshooting.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "linux-interview",
+            "file": "devops/linux/chapters/04-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "git",
+        "title": "Git",
+        "file": "devops/git/index.md",
+        "children": []
+      },
+      {
+        "slug": "docker",
+        "title": "Docker",
+        "file": "devops/docker/index.md",
+        "children": [
+          {
+            "title": "Dockerfile и образы",
+            "slug": "docker-dockerfile-images",
+            "file": "devops/docker/chapters/01-dockerfile-images.md"
+          },
+          {
+            "title": "Сети, тома, Compose",
+            "slug": "docker-networking-volumes-compose",
+            "file": "devops/docker/chapters/02-networking-volumes-compose.md"
+          },
+          {
+            "title": "Безопасность и troubleshooting",
+            "slug": "docker-security-troubleshooting",
+            "file": "devops/docker/chapters/03-security-troubleshooting.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "docker-interview",
+            "file": "devops/docker/chapters/04-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "cicd",
+        "title": "CI/CD (Jenkins/GitLab CI/TeamCity)",
+        "file": "devops/cicd/index.md",
+        "children": [
+          {
+            "title": "Пайплайны и практика",
+            "slug": "cicd-pipelines",
+            "file": "devops/cicd/chapters/01-pipelines.md"
+          },
+          {
+            "title": "Стратегии деплоя и интервью",
+            "slug": "cicd-strategies-interview",
+            "file": "devops/cicd/chapters/02-strategies-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "kubernetes",
+        "title": "Kubernetes / K8s",
+        "file": "devops/kubernetes/index.md",
+        "children": [
+          {
+            "title": "Архитектура и объекты",
+            "slug": "k8s-architecture-objects",
+            "file": "devops/kubernetes/chapters/01-architecture-objects.md"
+          },
+          {
+            "title": "Сеть и хранение",
+            "slug": "k8s-networking-storage",
+            "file": "devops/kubernetes/chapters/02-networking-storage.md"
+          },
+          {
+            "title": "Деплой и отладка",
+            "slug": "k8s-deploy-debug",
+            "file": "devops/kubernetes/chapters/03-deploy-debug.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "k8s-interview",
+            "file": "devops/kubernetes/chapters/04-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "terraform",
+        "title": "Terraform",
+        "file": "devops/terraform/index.md",
+        "children": [
+          {
+            "title": "Основы Terraform",
+            "slug": "terraform-core",
+            "file": "devops/terraform/chapters/01-core.md"
+          },
+          {
+            "title": "State, модули, интервью",
+            "slug": "terraform-state-modules-interview",
+            "file": "devops/terraform/chapters/02-state-modules-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "ansible",
+        "title": "Ansible",
+        "file": "devops/ansible/index.md",
+        "children": [
+          {
+            "title": "Основы и inventory",
+            "slug": "ansible-basics-inventory",
+            "file": "devops/ansible/chapters/01-basics-inventory.md"
+          },
+          {
+            "title": "Playbooks, roles, templates",
+            "slug": "ansible-playbooks-roles",
+            "file": "devops/ansible/chapters/02-playbooks-roles.md"
+          },
+          {
+            "title": "Vault, отладка, best practices",
+            "slug": "ansible-vault-debug",
+            "file": "devops/ansible/chapters/03-vault-debug.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "ansible-interview",
+            "file": "devops/ansible/chapters/04-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "monitoring",
+        "title": "Prometheus / Grafana",
+        "file": "devops/monitoring/index.md",
+        "children": [
+          {
+            "title": "Prometheus: архитектура и метрики",
+            "slug": "monitoring-prometheus",
+            "file": "devops/monitoring/chapters/01-prometheus.md"
+          },
+          {
+            "title": "PromQL, алерты и Alertmanager",
+            "slug": "monitoring-promql-alerting",
+            "file": "devops/monitoring/chapters/02-promql-alerting.md"
+          },
+          {
+            "title": "Grafana, SLI/SLO, практика",
+            "slug": "monitoring-grafana-slo",
+            "file": "devops/monitoring/chapters/03-grafana-slo.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "monitoring-interview",
+            "file": "devops/monitoring/chapters/04-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "nginx-apache",
+        "title": "Nginx / Apache",
+        "file": "devops/nginx-apache/index.md",
+        "children": [
+          {
+            "title": "Nginx: основы и конфиг",
+            "slug": "nginx-basics-config",
+            "file": "devops/nginx-apache/chapters/01-nginx-basics.md"
+          },
+          {
+            "title": "Reverse proxy, TLS, балансировка",
+            "slug": "nginx-proxy-tls-balancing",
+            "file": "devops/nginx-apache/chapters/02-proxy-tls-balancing.md"
+          },
+          {
+            "title": "Apache, кэширование, hardening",
+            "slug": "apache-cache-hardening",
+            "file": "devops/nginx-apache/chapters/03-apache-cache-hardening.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "nginx-apache-interview",
+            "file": "devops/nginx-apache/chapters/04-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "virtualization",
+        "title": "Виртуализация (VMware/Hyper-V и др.)",
+        "file": "devops/virtualization/index.md",
+        "children": [
+          {
+            "title": "Основы виртуализации",
+            "slug": "virtualization-basics",
+            "file": "devops/virtualization/chapters/01-basics.md"
+          },
+          {
+            "title": "Сеть/хранилище/VM lifecycle",
+            "slug": "virtualization-network-storage",
+            "file": "devops/virtualization/chapters/02-network-storage.md"
+          },
+          {
+            "title": "HA, backup, платформы",
+            "slug": "virtualization-ha-platforms",
+            "file": "devops/virtualization/chapters/03-ha-platforms.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "virtualization-interview",
+            "file": "devops/virtualization/chapters/04-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "kafka",
+        "title": "Kafka",
+        "file": "devops/kafka/index.md",
+        "children": [
+          {
+            "title": "Архитектура Kafka",
+            "slug": "kafka-architecture",
+            "file": "devops/kafka/chapters/01-architecture.md"
+          },
+          {
+            "title": "Producers, Consumers, гарантии доставки",
+            "slug": "kafka-producers-consumers",
+            "file": "devops/kafka/chapters/02-producers-consumers.md"
+          },
+          {
+            "title": "Хранение, операции, troubleshooting",
+            "slug": "kafka-ops-troubleshooting",
+            "file": "devops/kafka/chapters/03-ops-troubleshooting.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "kafka-interview",
+            "file": "devops/kafka/chapters/04-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "zabbix",
+        "title": "Zabbix",
+        "file": "devops/zabbix/index.md",
+        "children": [
+          {
+            "title": "Архитектура и установка",
+            "slug": "zabbix-architecture",
+            "file": "devops/zabbix/chapters/01-architecture.md"
+          },
+          {
+            "title": "Items, triggers, actions, templates",
+            "slug": "zabbix-items-triggers",
+            "file": "devops/zabbix/chapters/02-items-triggers.md"
+          },
+          {
+            "title": "Discovery, практики, troubleshooting",
+            "slug": "zabbix-discovery-ops",
+            "file": "devops/zabbix/chapters/03-discovery-ops.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "zabbix-interview",
+            "file": "devops/zabbix/chapters/04-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "windows-ad",
+        "title": "Windows Server / Active Directory",
+        "file": "devops/windows-ad/index.md",
+        "children": [
+          {
+            "title": "AD DS, домены, DNS",
+            "slug": "windows-ad-basics",
+            "file": "devops/windows-ad/chapters/01-ad-basics.md"
+          },
+          {
+            "title": "Пользователи, GPO, аутентификация",
+            "slug": "windows-ad-gpo-auth",
+            "file": "devops/windows-ad/chapters/02-gpo-auth.md"
+          },
+          {
+            "title": "FSMO, репликация, backup",
+            "slug": "windows-ad-fsmo-replication",
+            "file": "devops/windows-ad/chapters/03-fsmo-replication.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "windows-ad-interview",
+            "file": "devops/windows-ad/chapters/04-interview.md"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "databases",
+    "title": "Базы данных",
+    "file": "databases/index.md",
+    "children": [
+      {
+        "slug": "postgresql",
+        "title": "PostgreSQL",
+        "file": "databases/postgresql/index.md",
+        "children": [
+          {
+            "title": "SQL и моделирование данных",
+            "slug": "postgresql-sql-modeling",
+            "file": "databases/postgresql/chapters/01-sql-modeling.md"
+          },
+          {
+            "title": "Индексы и оптимизация",
+            "slug": "postgresql-indexes-performance",
+            "file": "databases/postgresql/chapters/02-indexes-performance.md"
+          },
+          {
+            "title": "Транзакции, MVCC, блокировки",
+            "slug": "postgresql-transactions-mvcc",
+            "file": "databases/postgresql/chapters/03-transactions-mvcc.md"
+          },
+          {
+            "title": "Администрирование, backup, репликация",
+            "slug": "postgresql-admin-replication",
+            "file": "databases/postgresql/chapters/04-admin-replication.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "postgresql-interview",
+            "file": "databases/postgresql/chapters/05-interview.md"
+          }
+        ]
+      },
+      {
+        "title": "Redis",
+        "slug": "redis",
+        "file": "databases/redis/index.md",
+        "children": [
+          {
+            "title": "Типы данных и команды",
+            "slug": "redis-data-types",
+            "file": "databases/redis/chapters/01-data-types.md"
+          },
+          {
+            "title": "Персистентность, память, репликация",
+            "slug": "redis-persistence-replication",
+            "file": "databases/redis/chapters/02-persistence-replication.md"
+          },
+          {
+            "title": "Паттерны и вопросы",
+            "slug": "redis-interview",
+            "file": "databases/redis/chapters/03-interview.md"
+          }
+        ]
+      },
+      {
+        "title": "NoSQL и MongoDB (база)",
+        "slug": "nosql-mongodb",
+        "file": "databases/nosql/index.md",
+        "children": [
+          {
+            "title": "Типы NoSQL и CAP",
+            "slug": "nosql-types-cap",
+            "file": "databases/nosql/chapters/01-types-cap.md"
+          },
+          {
+            "title": "MongoDB основы",
+            "slug": "mongodb-basics",
+            "file": "databases/nosql/chapters/02-mongodb-basics.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "nosql-interview",
+            "file": "databases/nosql/chapters/03-interview.md"
+          }
+        ]
+      },
+      {
+        "title": "MySQL",
+        "slug": "mysql",
+        "file": "databases/mysql/index.md",
+        "children": [
+          {
+            "title": "Основы SQL и движки",
+            "slug": "mysql-basics-engines",
+            "file": "databases/mysql/chapters/01-basics-engines.md"
+          },
+          {
+            "title": "Индексы, транзакции, репликация",
+            "slug": "mysql-indexes-replication",
+            "file": "databases/mysql/chapters/02-indexes-replication.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "mysql-interview",
+            "file": "databases/mysql/chapters/03-interview.md"
+          }
+        ]
+      },
+      {
+        "title": "MS SQL Server",
+        "slug": "mssql",
+        "file": "databases/mssql/index.md",
+        "children": [
+          {
+            "title": "Основы T-SQL и объекты",
+            "slug": "mssql-basics-tsql",
+            "file": "databases/mssql/chapters/01-basics-tsql.md"
+          },
+          {
+            "title": "Индексы, блокировки, обслуживание",
+            "slug": "mssql-indexes-maintenance",
+            "file": "databases/mssql/chapters/02-indexes-maintenance.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "mssql-interview",
+            "file": "databases/mssql/chapters/03-interview.md"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "programming",
+    "title": "Языки и низкоуровневые темы",
+    "file": "programming/index.md",
+    "children": [
+      {
+        "slug": "c-lang",
+        "title": "C",
+        "file": "programming/c/index.md",
+        "children": [
+          {
+            "title": "Базовый синтаксис и типы",
+            "slug": "c-basics",
+            "file": "programming/c/chapters/01-basics.md"
+          },
+          {
+            "title": "Указатели и память",
+            "slug": "c-pointers-memory",
+            "file": "programming/c/chapters/02-pointers-memory.md"
+          },
+          {
+            "title": "Структуры, union, enum",
+            "slug": "c-structs-unions-enums",
+            "file": "programming/c/chapters/03-structs-unions-enums.md"
+          },
+          {
+            "title": "Файлы, ошибки, сборка",
+            "slug": "c-files-build",
+            "file": "programming/c/chapters/04-files-errors-build.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "c-interview",
+            "file": "programming/c/chapters/05-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "cpp",
+        "title": "C++",
+        "file": "programming/cpp/index.md",
+        "children": [
+          {
+            "title": "Базовый синтаксис и ООП",
+            "slug": "cpp-basics-oop",
+            "file": "programming/cpp/chapters/01-basics-oop.md"
+          },
+          {
+            "title": "RAII, память, умные указатели",
+            "slug": "cpp-raii-memory",
+            "file": "programming/cpp/chapters/02-raii-memory-smart-pointers.md"
+          },
+          {
+            "title": "STL и шаблоны",
+            "slug": "cpp-stl-templates",
+            "file": "programming/cpp/chapters/03-stl-templates.md"
+          },
+          {
+            "title": "Современный C++ и многопоточность",
+            "slug": "cpp-modern-concurrency",
+            "file": "programming/cpp/chapters/04-modern-cpp-concurrency.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "cpp-interview",
+            "file": "programming/cpp/chapters/05-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "csharp",
+        "title": "C#",
+        "file": "programming/csharp/index.md",
+        "children": [
+          {
+            "title": "Базовый синтаксис и типы",
+            "slug": "csharp-basics-types",
+            "file": "programming/csharp/chapters/01-basics-types.md"
+          },
+          {
+            "title": "ООП, generics, LINQ",
+            "slug": "csharp-oop-generics",
+            "file": "programming/csharp/chapters/02-oop-generics.md"
+          },
+          {
+            "title": "Async и память/GC",
+            "slug": "csharp-async-memory",
+            "file": "programming/csharp/chapters/03-async-memory.md"
+          },
+          {
+            "title": ".NET tooling и практика",
+            "slug": "csharp-dotnet-tooling",
+            "file": "programming/csharp/chapters/04-dotnet-tooling.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "csharp-interview",
+            "file": "programming/csharp/chapters/05-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "java",
+        "title": "Java",
+        "file": "programming/java/index.md",
+        "children": [
+          {
+            "title": "Базовый синтаксис и ООП",
+            "slug": "java-basics-oop",
+            "file": "programming/java/chapters/01-basics-oop.md"
+          },
+          {
+            "title": "Коллекции и generics",
+            "slug": "java-collections-generics",
+            "file": "programming/java/chapters/02-collections-generics.md"
+          },
+          {
+            "title": "JVM, память, GC",
+            "slug": "java-jvm-memory-gc",
+            "file": "programming/java/chapters/03-jvm-memory-gc.md"
+          },
+          {
+            "title": "Многопоточность и сборка",
+            "slug": "java-concurrency-build",
+            "file": "programming/java/chapters/04-concurrency-build.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "java-interview",
+            "file": "programming/java/chapters/05-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "python",
+        "title": "Python",
+        "file": "programming/python/index.md",
+        "children": [
+          {
+            "title": "Базовый синтаксис и структуры данных",
+            "slug": "python-basics",
+            "file": "programming/python/chapters/01-basics.md"
+          },
+          {
+            "title": "ООП, модули, исключения",
+            "slug": "python-oop-modules",
+            "file": "programming/python/chapters/02-oop-modules.md"
+          },
+          {
+            "title": "Типизация и async",
+            "slug": "python-typing-async",
+            "file": "programming/python/chapters/03-typing-async.md"
+          },
+          {
+            "title": "GIL, память, инструменты",
+            "slug": "python-gil-memory-tooling",
+            "file": "programming/python/chapters/04-gil-memory-tooling.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "python-interview",
+            "file": "programming/python/chapters/05-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "rust",
+        "title": "Rust",
+        "file": "programming/rust/index.md",
+        "children": [
+          {
+            "title": "Базовый синтаксис и ownership",
+            "slug": "rust-basics",
+            "file": "programming/rust/chapters/01-basics.md"
+          },
+          {
+            "title": "Borrowing и lifetimes",
+            "slug": "rust-borrowing-lifetimes",
+            "file": "programming/rust/chapters/02-ownership-borrowing-lifetimes.md"
+          },
+          {
+            "title": "Типы, traits, ошибки",
+            "slug": "rust-types-traits-errors",
+            "file": "programming/rust/chapters/03-types-traits-errors.md"
+          },
+          {
+            "title": "Память, конкуррентность, tooling",
+            "slug": "rust-memory-concurrency-tooling",
+            "file": "programming/rust/chapters/04-memory-concurrency-tooling.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "rust-interview",
+            "file": "programming/rust/chapters/05-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "x86-asm",
+        "title": "x86 Assembly (CS216 Guide)",
+        "file": "programming/x86-asm/index.md",
+        "children": [
+          {
+            "title": "Базовый синтаксис и регистры",
+            "slug": "x86-registers-syntax",
+            "file": "programming/x86-asm/chapters/01-registers-syntax.md"
+          },
+          {
+            "title": "Память, стек и адресация",
+            "slug": "x86-memory-stack",
+            "file": "programming/x86-asm/chapters/02-memory-stack-addressing.md"
+          },
+          {
+            "title": "Вызовы функций и ABI",
+            "slug": "x86-calling-conventions",
+            "file": "programming/x86-asm/chapters/03-calling-conventions.md"
+          },
+          {
+            "title": "Инструкции и управляющий поток",
+            "slug": "x86-instructions-control-flow",
+            "file": "programming/x86-asm/chapters/04-instructions-control-flow.md"
+          },
+          {
+            "title": "Отладка и вопросы на собеседовании",
+            "slug": "x86-debugging-interview",
+            "file": "programming/x86-asm/chapters/05-debugging-interview.md"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "security",
+    "title": "Безопасность и протоколы",
+    "file": "security/index.md",
+    "children": [
+      {
+        "slug": "openssl",
+        "title": "OpenSSL",
+        "file": "security/openssl/index.md",
+        "children": [
+          {
+            "title": "Криптография и сертификаты",
+            "slug": "openssl-crypto-certs",
+            "file": "security/openssl/chapters/01-crypto-certs.md"
+          },
+          {
+            "title": "Практика openssl и TLS",
+            "slug": "openssl-practice-tls",
+            "file": "security/openssl/chapters/02-practice-tls.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "openssl-interview",
+            "file": "security/openssl/chapters/03-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "openssh",
+        "title": "OpenSSH",
+        "file": "security/openssh/index.md",
+        "children": [
+          {
+            "title": "Ключи, аутентификация, конфиг",
+            "slug": "openssh-keys-auth",
+            "file": "security/openssh/chapters/01-keys-auth.md"
+          },
+          {
+            "title": "Туннели, перенос файлов, hardening",
+            "slug": "openssh-tunnels-hardening",
+            "file": "security/openssh/chapters/02-tunnels-hardening.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "openssh-interview",
+            "file": "security/openssh/chapters/03-interview.md"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cs",
+    "title": "CS основы и проекты",
+    "file": "cs/index.md",
+    "children": [
+      {
+        "slug": "cs50",
+        "title": "Harvard CS50x",
+        "file": "cs/cs50/index.md",
+        "children": []
+      },
+      {
+        "slug": "build-your-own-x",
+        "title": "Build Your Own X",
+        "file": "cs/build-your-own-x/index.md",
+        "children": [
+          {
+            "title": "Как учиться по проектам",
+            "slug": "byox-how-to",
+            "file": "cs/build-your-own-x/chapters/01-how-to.md"
+          },
+          {
+            "title": "Системы, сети, базы",
+            "slug": "byox-systems",
+            "file": "cs/build-your-own-x/chapters/02-systems.md"
+          },
+          {
+            "title": "Языки, DevTools, игры, прочее",
+            "slug": "byox-devtools",
+            "file": "cs/build-your-own-x/chapters/03-devtools.md"
+          },
+          {
+            "title": "План и вопросы",
+            "slug": "byox-interview",
+            "file": "cs/build-your-own-x/chapters/04-interview.md"
+          }
+        ]
+      },
+      {
+        "title": "Алгоритмы и структуры данных",
+        "slug": "algorithms-data-structures",
+        "file": "cs/algorithms/index.md",
+        "children": [
+          {
+            "title": "Сложность и базовые структуры",
+            "slug": "ads-complexity-basics",
+            "file": "cs/algorithms/chapters/01-complexity-basics.md"
+          },
+          {
+            "title": "Сортировки и поиск",
+            "slug": "ads-sorting-search",
+            "file": "cs/algorithms/chapters/02-sorting-search.md"
+          },
+          {
+            "title": "Графы, деревья, динамика",
+            "slug": "ads-graphs-dp",
+            "file": "cs/algorithms/chapters/03-graphs-dp.md"
+          },
+          {
+            "title": "Вопросы на собеседовании",
+            "slug": "ads-interview",
+            "file": "cs/algorithms/chapters/04-interview.md"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "university",
+    "title": "Университетские материалы (todo)",
+    "file": "university/index.md",
+    "children": [
+      {
+        "slug": "oop",
+        "title": "ООП / ООТПиСП",
+        "file": "university/oop/index.md",
+        "children": [
+          {
+            "title": "Классы, объекты, инкапсуляция",
+            "slug": "oop-basics",
+            "file": "university/oop/chapters/01-basics.md"
+          },
+          {
+            "title": "Наследование и полиморфизм",
+            "slug": "oop-inheritance-polymorphism",
+            "file": "university/oop/chapters/02-inheritance-polymorphism.md"
+          },
+          {
+            "title": "SOLID, паттерны, вопросы",
+            "slug": "oop-solid-interview",
+            "file": "university/oop/chapters/03-solid-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "kpo",
+        "title": "КПО",
+        "file": "university/kpo/index.md",
+        "children": [
+          {
+            "title": "Жизненный цикл и требования",
+            "slug": "kpo-lifecycle-requirements",
+            "file": "university/kpo/chapters/01-lifecycle-requirements.md"
+          },
+          {
+            "title": "Проектирование, качество, тестирование",
+            "slug": "kpo-design-testing",
+            "file": "university/kpo/chapters/02-design-testing.md"
+          },
+          {
+            "title": "Конфигурация, сборка, документация",
+            "slug": "kpo-config-docs",
+            "file": "university/kpo/chapters/03-config-docs.md"
+          },
+          {
+            "title": "Вопросы на экзамен/собеседовании",
+            "slug": "kpo-interview",
+            "file": "university/kpo/chapters/04-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "ksis",
+        "title": "КСиС (сети)",
+        "file": "university/ksis/index.md",
+        "children": [
+          {
+            "title": "Модели OSI/TCP-IP и адресация",
+            "slug": "ksis-osi-tcpip",
+            "file": "university/ksis/chapters/01-osi-tcpip.md"
+          },
+          {
+            "title": "Протоколы и маршрутизация",
+            "slug": "ksis-protocols-routing",
+            "file": "university/ksis/chapters/02-protocols-routing.md"
+          },
+          {
+            "title": "Диагностика и вопросы",
+            "slug": "ksis-interview",
+            "file": "university/ksis/chapters/03-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "kt",
+        "title": "КТ (компьютерные технологии)",
+        "file": "university/kt/index.md",
+        "children": [
+          {
+            "title": "Основы теории информации",
+            "slug": "kt-information-theory",
+            "file": "university/kt/chapters/01-information-theory.md"
+          },
+          {
+            "title": "Кодирование и сжатие",
+            "slug": "kt-coding-compression",
+            "file": "university/kt/chapters/02-coding-compression.md"
+          },
+          {
+            "title": "Вопросы и практика",
+            "slug": "kt-interview",
+            "file": "university/kt/chapters/03-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "tvims",
+        "title": "ТВиМС",
+        "file": "university/tvims/index.md",
+        "children": [
+          {
+            "title": "Вероятность и случайные величины",
+            "slug": "tvims-probability",
+            "file": "university/tvims/chapters/01-probability.md"
+          },
+          {
+            "title": "Распределения и статистика",
+            "slug": "tvims-statistics",
+            "file": "university/tvims/chapters/02-statistics.md"
+          },
+          {
+            "title": "Вопросы и задачи",
+            "slug": "tvims-interview",
+            "file": "university/tvims/chapters/03-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "cos",
+        "title": "ЦОС (цифровая обработка сигналов)",
+        "file": "university/cos/index.md",
+        "children": [
+          {
+            "title": "Сигналы и дискретизация",
+            "slug": "cos-signals-sampling",
+            "file": "university/cos/chapters/01-signals-sampling.md"
+          },
+          {
+            "title": "DFT/FFT, спектр, окна",
+            "slug": "cos-dft-fft",
+            "file": "university/cos/chapters/02-dft-fft.md"
+          },
+          {
+            "title": "Фильтры, свёртка, корреляция",
+            "slug": "cos-filters-convolution",
+            "file": "university/cos/chapters/03-filters-convolution.md"
+          },
+          {
+            "title": "Вопросы и практика",
+            "slug": "cos-interview-practice",
+            "file": "university/cos/chapters/04-interview-practice.md"
+          }
+        ]
+      },
+      {
+        "slug": "povs",
+        "title": "ПОВС",
+        "file": "university/povs/index.md",
+        "children": [
+          {
+            "title": "STM32, GPIO, таймеры",
+            "slug": "povs-stm32-gpio-timers",
+            "file": "university/povs/chapters/01-stm32-gpio-timers.md"
+          },
+          {
+            "title": "UART/ADC/DMA/прерывания",
+            "slug": "povs-uart-adc-dma",
+            "file": "university/povs/chapters/02-uart-adc-dma.md"
+          },
+          {
+            "title": "Практика, отчёты, вопросы",
+            "slug": "povs-practice-interview",
+            "file": "university/povs/chapters/03-practice-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "vt",
+        "title": "ВТ (вычислительная техника)",
+        "file": "university/vt/index.md",
+        "children": [
+          {
+            "title": "Архитектура компьютера",
+            "slug": "vt-architecture",
+            "file": "university/vt/chapters/01-architecture.md"
+          },
+          {
+            "title": "Память и шины",
+            "slug": "vt-memory-bus",
+            "file": "university/vt/chapters/02-memory-bus.md"
+          },
+          {
+            "title": "Вопросы и практика",
+            "slug": "vt-interview",
+            "file": "university/vt/chapters/03-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "ibg",
+        "title": "ИБГ / коллизии в праве",
+        "file": "university/ibg/index.md",
+        "children": [
+          {
+            "title": "Основы информационной безопасности",
+            "slug": "ibg-basics",
+            "file": "university/ibg/chapters/01-basics.md"
+          },
+          {
+            "title": "Угрозы и защита",
+            "slug": "ibg-threats-defense",
+            "file": "university/ibg/chapters/02-threats-defense.md"
+          },
+          {
+            "title": "Вопросы и практика",
+            "slug": "ibg-interview",
+            "file": "university/ibg/chapters/03-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "rpodmp",
+        "title": "РПОдМП",
+        "file": "university/rpodmp/index.md",
+        "children": [
+          {
+            "title": "Основы мобильной разработки",
+            "slug": "rpodmp-basics",
+            "file": "university/rpodmp/chapters/01-basics.md"
+          },
+          {
+            "title": "Архитектура и данные",
+            "slug": "rpodmp-architecture",
+            "file": "university/rpodmp/chapters/02-architecture.md"
+          },
+          {
+            "title": "Вопросы и практика",
+            "slug": "rpodmp-interview",
+            "file": "university/rpodmp/chapters/03-interview.md"
+          }
+        ]
+      },
+      {
+        "slug": "exam-prep",
+        "title": "Экзаменационные материалы и билеты",
+        "file": "university/exam-prep.md",
+        "children": []
+      }
+    ]
+  }
+]

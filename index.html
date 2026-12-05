@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Docs Mini App</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div>
+          <div class="eyebrow">Личная база знаний</div>
+          <h1 class="title">Документация</h1>
+        </div>
+        <div id="userBadge" class="badge">Проверка доступа…</div>
+      </header>
+
+      <nav class="tabs" aria-label="Разделы">
+        <button class="tab active" data-tab="toc">Оглавление</button>
+        <button class="tab" data-tab="quiz">Тест</button>
+      </nav>
+
+      <main>
+        <section id="tab-toc" class="tab-panel active">
+          <div class="layout">
+            <aside class="panel tree-panel">
+              <div class="panel-title">Темы</div>
+              <div id="tree" class="tree">Загрузка…</div>
+            </aside>
+            <article class="panel content-panel">
+              <div class="content-header">
+                <div id="breadcrumb" class="breadcrumb">Выберите тему</div>
+              </div>
+              <div id="content" class="content markdown-body">
+                <p class="muted">Выберите тему слева, чтобы открыть материал.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="tab-quiz" class="tab-panel">
+          <div class="quiz-layout">
+            <aside class="panel quiz-setup">
+              <div class="panel-title">Настройка теста</div>
+              <p class="muted small">Выберите темы. Если ничего не выбрано, используются все темы.</p>
+              <div id="topicPicker" class="topic-picker">Загрузка…</div>
+              <div class="quiz-actions">
+                <button id="selectAllTopicsBtn" class="btn secondary">Выбрать все вопросы</button>
+                <button id="clearTopicsBtn" class="btn ghost">Снять все</button>
+                <button id="applyTopicsBtn" class="btn secondary">Применить темы</button>
+              </div>
+            </aside>
+
+            <article class="panel quiz-panel">
+              <div class="quiz-top">
+                <div>
+                  <div class="panel-title">Вопрос</div>
+                  <div id="quizScope" class="muted small">Темы: все</div>
+                </div>
+                <div class="stats">
+                  <div class="stat">
+                    <span class="stat-label">Верно</span>
+                    <span id="statCorrect" class="stat-value">0</span>
+                  </div>
+                  <div class="stat">
+                    <span class="stat-label">Всего</span>
+                    <span id="statTotal" class="stat-value">0</span>
+                  </div>
+                  <button id="resetStatsBtn" class="btn ghost" title="Сбросить статистику">Сброс</button>
+                </div>
+              </div>
+
+              <div id="quizBody" class="quiz-body">
+                <p class="muted">Загрузка вопросов…</p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

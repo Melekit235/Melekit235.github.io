@@ -1,0 +1,5537 @@
+[
+  {
+    "id": "mcp1",
+    "topics": [
+      "mcp"
+    ],
+    "question": "Что такое MCP? ",
+    "options": [
+      "Протокол для стандартизированного подключения AI к инструментам и данным",
+      "База данных для логов",
+      "Формат сжатия моделей",
+      "Язык программирования для нейросетей"
+    ],
+    "correctIndex": 0,
+    "explanation": "MCP (Model Context Protocol) — открытый стандарт подключения AI-приложений к контексту, инструментам и данным."
+  },
+  {
+    "id": "mcp2",
+    "topics": [
+      "mcp"
+    ],
+    "question": "Какие роли есть в архитектуре MCP?",
+    "options": [
+      "Frontend, Backend, DB",
+      "Producer, Broker, Consumer",
+      "Master, Worker, Agent",
+      "Host, Client, Server"
+    ],
+    "correctIndex": 3,
+    "explanation": "Host управляет клиентами, Client держит соединение, Server предоставляет tools/resources/prompts."
+  },
+  {
+    "id": "mcp3",
+    "topics": [
+      "mcp"
+    ],
+    "question": "Какой транспорт рекомендуется для удалённых MCP-серверов?",
+    "options": [
+      "UDP multicast",
+      "Streamable HTTP",
+      "Telnet",
+      "FTP"
+    ],
+    "correctIndex": 1,
+    "explanation": "Для remote-сценариев используется Streamable HTTP; STDIO — для локальных процессов."
+  },
+  {
+    "id": "mcp4",
+    "topics": [
+      "mcp"
+    ],
+    "question": "Что из перечисленного сервер MCP может предоставлять?",
+    "options": [
+      "Только SQL-таблицы",
+      "Tools, Resources, Prompts",
+      "Только логи",
+      "Только Docker-образы"
+    ],
+    "correctIndex": 1,
+    "explanation": "Три ключевых примитива MCP: tools, resources и prompts."
+  },
+  {
+    "id": "ag1",
+    "topics": [
+      "ai-agents"
+    ],
+    "question": "Что такое AI-агент в практическом смысле?",
+    "options": [
+      "Любая нейросеть с GPU",
+      "Только чат-бот без инструментов",
+      "Скрипт без модели",
+      "LLM-система, которая может планировать и вызывать инструменты для достижения цели"
+    ],
+    "correctIndex": 3,
+    "explanation": "Агент сочетает модель, цель, инструменты и цикл принятия решений."
+  },
+  {
+    "id": "ag2",
+    "topics": [
+      "ai-agents"
+    ],
+    "question": "Что обычно входит в агентный цикл?",
+    "options": [
+      "Только обучение модели",
+      "Только деплой",
+      "Только компиляция",
+      "Наблюдение -> рассуждение/план -> действие инструментом -> оценка результата"
+    ],
+    "correctIndex": 3,
+    "explanation": "Агент итеративно действует и проверяет результат."
+  },
+  {
+    "id": "ag3",
+    "topics": [
+      "ai-agents"
+    ],
+    "question": "Зачем агенту память?",
+    "options": [
+      "Чтобы заменить CPU",
+      "Чтобы сохранять контекст и результаты прошлых шагов",
+      "Чтобы шифровать трафик",
+      "Чтобы ускорить DNS"
+    ],
+    "correctIndex": 1,
+    "explanation": "Память помогает сохранять состояние задачи и избегать повторов."
+  },
+  {
+    "id": "ag4",
+    "topics": [
+      "ai-agents"
+    ],
+    "question": "Как снизить риск опасных действий агента?",
+    "options": [
+      "Отключить проверки",
+      "Дать полный root-доступ без логов",
+      "Ограничить инструменты, требовать подтверждения и логировать действия",
+      "Скрыть промпты от всех"
+    ],
+    "correctIndex": 2,
+    "explanation": "Нужны least privilege, human-in-the-loop для рискованных операций и аудит."
+  },
+  {
+    "id": "pt1",
+    "topics": [
+      "pytorch"
+    ],
+    "question": "Что такое Tensor в PyTorch?",
+    "options": [
+      "SQL-таблица",
+      "Только изображение",
+      "Текстовый файл",
+      "Многомерный массив (основная структура данных)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tensor — базовый n-мерный массив для данных и вычислений."
+  },
+  {
+    "id": "pt2",
+    "topics": [
+      "pytorch"
+    ],
+    "question": "За что отвечает autograd?",
+    "options": [
+      "Сжатие модели в zip",
+      "Загрузку датасета из интернета",
+      "Автоматическое вычисление градиентов",
+      "Рендеринг UI"
+    ],
+    "correctIndex": 2,
+    "explanation": "Autograd строит граф операций и считает градиенты для обратного прохода."
+  },
+  {
+    "id": "pt3",
+    "topics": [
+      "pytorch"
+    ],
+    "question": "Какой типичный шаг в training loop?",
+    "options": [
+      "forward -> loss -> backward -> optimizer.step()",
+      "Только сохранение модели",
+      "Только forward",
+      "Только чтение CSV"
+    ],
+    "correctIndex": 0,
+    "explanation": "Стандартный цикл: расчёт потерь, backprop и обновление весов."
+  },
+  {
+    "id": "pt4",
+    "topics": [
+      "pytorch"
+    ],
+    "question": "Зачем вызывать model.eval() и torch.no_grad() при валидации?",
+    "options": [
+      "Включить обучение",
+      "Отключить dropout/обучающее поведение и не считать градиенты",
+      "Удалить веса",
+      "Ускорить интернет"
+    ],
+    "correctIndex": 1,
+    "explanation": "На валидации градиенты не нужны, а поведение некоторых слоёв должно быть детерминированным."
+  },
+  {
+    "id": "aws1",
+    "topics": [
+      "aws-cloud-practitioner"
+    ],
+    "question": "Что описывает модель Shared Responsibility в AWS?",
+    "options": [
+      "AWS отвечает за безопасность облака, клиент — за безопасность в облаке",
+      "Клиент отвечает за всё",
+      "AWS отвечает за данные приложения полностью",
+      "Ответственность всегда одинаковая для всех сервисов"
+    ],
+    "correctIndex": 0,
+    "explanation": "Граница ответственности зависит от типа сервиса, но разделение сохраняется."
+  },
+  {
+    "id": "aws2",
+    "topics": [
+      "aws-cloud-practitioner"
+    ],
+    "question": "Какой сервис даёт виртуальные машины в AWS?",
+    "options": [
+      "EC2",
+      "Lambda",
+      "S3",
+      "RDS"
+    ],
+    "correctIndex": 0,
+    "explanation": "EC2 — вычислительные инстансы (VM)."
+  },
+  {
+    "id": "aws3",
+    "topics": [
+      "aws-cloud-practitioner"
+    ],
+    "question": "Для чего используется S3?",
+    "options": [
+      "Очередь сообщений",
+      "DNS-записи",
+      "Объектное хранилище",
+      "Реляционная БД"
+    ],
+    "correctIndex": 2,
+    "explanation": "S3 хранит объекты (файлы) в бакетах."
+  },
+  {
+    "id": "aws4",
+    "topics": [
+      "aws-cloud-practitioner"
+    ],
+    "question": "Какой сервис подходит для serverless-функций?",
+    "options": [
+      "Route 53",
+      "EBS",
+      "EC2",
+      "AWS Lambda"
+    ],
+    "correctIndex": 3,
+    "explanation": "Lambda запускает код по событию без управления серверами."
+  },
+  {
+    "id": "lin1",
+    "topics": [
+      "linux"
+    ],
+    "question": "Что делает команда chmod?",
+    "options": [
+      "Показывает процессы",
+      "Монтирует диск",
+      "Меняет владельца",
+      "Меняет права доступа к файлу/каталогу"
+    ],
+    "correctIndex": 3,
+    "explanation": "chmod изменяет режим доступа (r/w/x)."
+  },
+  {
+    "id": "lin2",
+    "topics": [
+      "linux"
+    ],
+    "question": "Какая команда показывает запущенные процессы в реальном времени?",
+    "options": [
+      "ls",
+      "top/htop",
+      "pwd",
+      "tar"
+    ],
+    "correctIndex": 1,
+    "explanation": "top/htop отображают процессы и нагрузку."
+  },
+  {
+    "id": "lin3",
+    "topics": [
+      "linux"
+    ],
+    "question": "Что такое systemd unit?",
+    "options": [
+      "Конфигурация сервиса/ресурса, управляемого systemd",
+      "Ядро Linux",
+      "Файловая система",
+      "Пользователь root"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unit описывает сервис, таймер, mount и т.д."
+  },
+  {
+    "id": "lin4",
+    "topics": [
+      "linux"
+    ],
+    "question": "Какой каталог обычно содержит конфигурацию системы?",
+    "options": [
+      "/etc",
+      "/tmp",
+      "/bin",
+      "/home"
+    ],
+    "correctIndex": 0,
+    "explanation": "/etc — стандартное место конфигураций."
+  },
+  {
+    "id": "git1",
+    "topics": [
+      "git"
+    ],
+    "question": "Что делает git commit?",
+    "options": [
+      "Отправляет код на сервер",
+      "Сливает все ветки",
+      "Фиксирует снимок staged-изменений в истории",
+      "Удаляет ветку"
+    ],
+    "correctIndex": 2,
+    "explanation": "Commit сохраняет изменения в локальном репозитории."
+  },
+  {
+    "id": "git2",
+    "topics": [
+      "git"
+    ],
+    "question": "Чем merge отличается от rebase (в общем)?",
+    "options": [
+      "merge работает только с GitHub",
+      "rebase удаляет историю",
+      "Разницы нет",
+      "merge сохраняет ветвление истории, rebase переписывает базу коммитов"
+    ],
+    "correctIndex": 3,
+    "explanation": "merge создаёт merge-коммит (обычно), rebase переносит коммиты на новую базу."
+  },
+  {
+    "id": "git3",
+    "topics": [
+      "git"
+    ],
+    "question": "Какая команда показывает состояние рабочего дерева?",
+    "options": [
+      "git clone",
+      "git push",
+      "git tag",
+      "git status"
+    ],
+    "correctIndex": 3,
+    "explanation": "status показывает изменённые/staged/untracked файлы."
+  },
+  {
+    "id": "git4",
+    "topics": [
+      "git"
+    ],
+    "question": "Зачем нужен .gitignore?",
+    "options": [
+      "Чтобы шифровать репозиторий",
+      "Чтобы ускорить CPU",
+      "Чтобы хранить пароли",
+      "Чтобы не отслеживать лишние файлы"
+    ],
+    "correctIndex": 3,
+    "explanation": "gitignore исключает временные/сборочные/секретные файлы из трекинга."
+  },
+  {
+    "id": "doc1",
+    "topics": [
+      "docker"
+    ],
+    "question": "Что такое Docker image?",
+    "options": [
+      "Виртуальная машина с BIOS",
+      "Неизменяемый шаблон для запуска контейнера",
+      "Запущенный процесс",
+      "Сетевой кабель"
+    ],
+    "correctIndex": 1,
+    "explanation": "Image — слоистый read-only шаблон."
+  },
+  {
+    "id": "doc2",
+    "topics": [
+      "docker"
+    ],
+    "question": "Что делает docker compose up -d?",
+    "options": [
+      "Удаляет все образы",
+      "Поднимает сервисы из compose в фоне",
+      "Останавливает Docker",
+      "Создаёт Dockerfile"
+    ],
+    "correctIndex": 1,
+    "explanation": "Compose создаёт/запускает контейнеры по описанию."
+  },
+  {
+    "id": "doc3",
+    "topics": [
+      "docker"
+    ],
+    "question": "Чем контейнер отличается от VM (упрощённо)?",
+    "options": [
+      "Контейнер всегда тяжелее VM",
+      "VM не изолирует процессы",
+      "Разницы нет",
+      "Контейнер делит ядро хоста, VM содержит гостевую ОС"
+    ],
+    "correctIndex": 3,
+    "explanation": "Контейнеры легче, но изоляция иная, чем у VM."
+  },
+  {
+    "id": "doc4",
+    "topics": [
+      "docker"
+    ],
+    "question": "Зачем нужен volume?",
+    "options": [
+      "Для компиляции кода",
+      "Для DNS",
+      "Для ускорения CPU",
+      "Для сохранения данных вне жизненного цикла контейнера"
+    ],
+    "correctIndex": 3,
+    "explanation": "Volume хранит данные независимо от пересоздания контейнера."
+  },
+  {
+    "id": "ci1",
+    "topics": [
+      "cicd"
+    ],
+    "question": "Что такое CI?",
+    "options": [
+      "Резервное копирование",
+      "Частая интеграция изменений с автоматической сборкой/тестами",
+      "Ручной деплой раз в год",
+      "Мониторинг логов"
+    ],
+    "correctIndex": 1,
+    "explanation": "CI проверяет изменения автоматически при каждом push/PR."
+  },
+  {
+    "id": "ci2",
+    "topics": [
+      "cicd"
+    ],
+    "question": "Что такое CD (delivery/deployment)?",
+    "options": [
+      "Только код-ревью",
+      "Автоматизация поставки/развёртывания после CI",
+      "Удаление веток",
+      "Только написание кода"
+    ],
+    "correctIndex": 1,
+    "explanation": "CD доводит проверенные артефакты до среды."
+  },
+  {
+    "id": "ci3",
+    "topics": [
+      "cicd"
+    ],
+    "question": "Где обычно хранить секреты пайплайна?",
+    "options": [
+      "В README",
+      "В коде в открытом виде",
+      "В названии коммита",
+      "В секрет-хранилище/CI variables, а не в репозитории"
+    ],
+    "correctIndex": 3,
+    "explanation": "Секреты нельзя коммитить в git."
+  },
+  {
+    "id": "ci4",
+    "topics": [
+      "cicd"
+    ],
+    "question": "Что общего у Jenkins, GitLab CI и TeamCity?",
+    "options": [
+      "Автоматизируют сборку/тест/деплой пайплайны",
+      "Это браузеры",
+      "Это СУБД",
+      "Это контейнерные рантаймы"
+    ],
+    "correctIndex": 0,
+    "explanation": "Все три — CI/CD инструменты разной архитектуры."
+  },
+  {
+    "id": "k1",
+    "topics": [
+      "kubernetes"
+    ],
+    "question": "Что такое Pod в Kubernetes?",
+    "options": [
+      "Виртуальная машина",
+      "Git-репозиторий",
+      "Сетевой коммутатор",
+      "Минимальная deployable-сущность с одним или несколькими контейнерами"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pod — группа контейнеров с общими сетью/томами."
+  },
+  {
+    "id": "k2",
+    "topics": [
+      "kubernetes"
+    ],
+    "question": "Зачем нужен Deployment?",
+    "options": [
+      "Хранить пароли",
+      "Создавать Docker image",
+      "Логировать метрики",
+      "Декларативно управлять ReplicaSet/Pod и обновлениями"
+    ],
+    "correctIndex": 3,
+    "explanation": "Deployment обеспечивает желаемое число реплик и rollout."
+  },
+  {
+    "id": "k3",
+    "topics": [
+      "kubernetes"
+    ],
+    "question": "Что делает Service?",
+    "options": [
+      "Даёт стабильный доступ к набору Pod",
+      "Создаёт ноду",
+      "Шифрует диск",
+      "Собирает образ"
+    ],
+    "correctIndex": 0,
+    "explanation": "Service предоставляет стабильный IP/DNS и балансировку."
+  },
+  {
+    "id": "k4",
+    "topics": [
+      "kubernetes"
+    ],
+    "question": "Что хранит Secret?",
+    "options": [
+      "Чувствительные данные (в base64 в etcd по умолчанию)",
+      "Исходный код",
+      "Метрики Prometheus",
+      "Логи pod"
+    ],
+    "correctIndex": 0,
+    "explanation": "Secret для чувствительных данных; нужны RBAC и шифрование at rest."
+  },
+  {
+    "id": "tf1",
+    "topics": [
+      "terraform"
+    ],
+    "question": "Что такое IaC в контексте Terraform?",
+    "options": [
+      "Описание инфраструктуры кодом",
+      "Ручная настройка серверов",
+      "Тестирование UI",
+      "Мониторинг"
+    ],
+    "correctIndex": 0,
+    "explanation": "Terraform управляет инфраструктурой декларативно."
+  },
+  {
+    "id": "tf2",
+    "topics": [
+      "terraform"
+    ],
+    "question": "Что делает terraform plan?",
+    "options": [
+      "Удаляет инфраструктуру",
+      "Показывает план изменений без применения",
+      "Создаёт git-репозиторий",
+      "Запускает контейнер"
+    ],
+    "correctIndex": 1,
+    "explanation": "plan сравнивает желаемое состояние с реальным."
+  },
+  {
+    "id": "tf3",
+    "topics": [
+      "terraform"
+    ],
+    "question": "Зачем нужен state?",
+    "options": [
+      "Хранит логи приложения",
+      "Ускоряет CPU",
+      "Заменяет git",
+      "Хранит сопоставление ресурсов Terraform и реальной инфраструктуры"
+    ],
+    "correctIndex": 3,
+    "explanation": "State нужен для расчёта diff и управления ресурсами."
+  },
+  {
+    "id": "tf4",
+    "topics": [
+      "terraform"
+    ],
+    "question": "Почему state нельзя хранить в публичном репозитории?",
+    "options": [
+      "Это бинарник",
+      "Он слишком красивый",
+      "Terraform не читает файлы",
+      "В нём могут быть чувствительные данные"
+    ],
+    "correctIndex": 3,
+    "explanation": "State может содержать секреты/ID; хранить нужно в безопасном backend."
+  },
+  {
+    "id": "an1",
+    "topics": [
+      "ansible"
+    ],
+    "question": "Что такое playbook в Ansible?",
+    "options": [
+      "SQL-скрипт",
+      "YAML-сценарий задач для хостов",
+      "Бинарный файл ядра",
+      "Docker image"
+    ],
+    "correctIndex": 1,
+    "explanation": "Playbook описывает desired state/действия."
+  },
+  {
+    "id": "an2",
+    "topics": [
+      "ansible"
+    ],
+    "question": "Чем Ansible удобен для базовой автоматизации?",
+    "options": [
+      "Работает только на Windows",
+      "Не поддерживает YAML",
+      "Agentless, работает по SSH/WinRM",
+      "Требует агент на каждом хосте всегда"
+    ],
+    "correctIndex": 2,
+    "explanation": "Обычно достаточно SSH и Python на управляемых Linux-хостах."
+  },
+  {
+    "id": "an3",
+    "topics": [
+      "ansible"
+    ],
+    "question": "Что такое idempotency в Ansible?",
+    "options": [
+      "Случайный результат",
+      "Запуск только один раз",
+      "Каждый запуск ломает систему",
+      "Повторный запуск приводит к тому же результату без лишних изменений"
+    ],
+    "correctIndex": 3,
+    "explanation": "Идемпотентность — ключевое свойство безопасной автоматизации."
+  },
+  {
+    "id": "an4",
+    "topics": [
+      "ansible"
+    ],
+    "question": "Где хранить пароли для Ansible?",
+    "options": [
+      "В Ansible Vault/секрет-менеджере",
+      "В комментариях",
+      "В plain-text в git",
+      "В имени хоста"
+    ],
+    "correctIndex": 0,
+    "explanation": "Секреты нужно шифровать."
+  },
+  {
+    "id": "mon1",
+    "topics": [
+      "monitoring"
+    ],
+    "question": "Как Prometheus обычно собирает метрики?",
+    "options": [
+      "Только push в FTP",
+      "Через DNS",
+      "Только через email",
+      "Pull-моделью: опрашивает /metrics endpoints"
+    ],
+    "correctIndex": 3,
+    "explanation": "Prometheus скрейпит targets по HTTP."
+  },
+  {
+    "id": "mon2",
+    "topics": [
+      "monitoring"
+    ],
+    "question": "Для чего нужен Alertmanager?",
+    "options": [
+      "Маршрутизация/группировка/дедупликация алертов",
+      "Хранение дашбордов",
+      "Сборка кода",
+      "Сбор логов"
+    ],
+    "correctIndex": 0,
+    "explanation": "Alertmanager получает алерты от Prometheus и отправляет уведомления."
+  },
+  {
+    "id": "mon3",
+    "topics": [
+      "monitoring"
+    ],
+    "question": "Что такое Grafana в связке с Prometheus?",
+    "options": [
+      "База данных",
+      "Load balancer",
+      "Инструмент визуализации/дашбордов",
+      "CI-сервер"
+    ],
+    "correctIndex": 2,
+    "explanation": "Grafana строит графики по datasource, включая Prometheus."
+  },
+  {
+    "id": "mon4",
+    "topics": [
+      "monitoring"
+    ],
+    "question": "Что такое label в Prometheus?",
+    "options": [
+      "Порт сервера",
+      "Тип диска",
+      "Пароль",
+      "Ключ-значение для идентификации временного ряда"
+    ],
+    "correctIndex": 3,
+    "explanation": "Labels позволяют фильтровать и агрегировать метрики."
+  },
+  {
+    "id": "na1",
+    "topics": [
+      "nginx-apache"
+    ],
+    "question": "Что делает reverse proxy?",
+    "options": [
+      "Принимает запросы клиентов и проксирует их на backend",
+      "Компилирует код",
+      "Хранит БД",
+      "Назначает IP"
+    ],
+    "correctIndex": 0,
+    "explanation": "Прокси скрывает backend и добавляет балансировку/кэш/TLS."
+  },
+  {
+    "id": "na2",
+    "topics": [
+      "nginx-apache"
+    ],
+    "question": "Какой контекст в Nginx отвечает за виртуальный хост?",
+    "options": [
+      "main()",
+      "server",
+      "httpd",
+      "pod"
+    ],
+    "correctIndex": 1,
+    "explanation": "server block определяет host/port и правила обработки."
+  },
+  {
+    "id": "na3",
+    "topics": [
+      "nginx-apache"
+    ],
+    "question": "Почему TLS лучше терминировать на proxy корректно настроенным?",
+    "options": [
+      "Централизует сертификаты и настройки безопасности",
+      "Ускоряет диск",
+      "Отключает HTTP",
+      "Заменяет firewall"
+    ],
+    "correctIndex": 0,
+    "explanation": "На proxy проще управлять сертификатами и политиками."
+  },
+  {
+    "id": "na4",
+    "topics": [
+      "nginx-apache"
+    ],
+    "question": "Что такое upstream в Nginx?",
+    "options": [
+      "Тип лога",
+      "DNS-зона",
+      "Группа backend-серверов для проксирования/балансировки",
+      "Пользователь Linux"
+    ],
+    "correctIndex": 2,
+    "explanation": "upstream описывает backend pool."
+  },
+  {
+    "id": "virt1",
+    "topics": [
+      "virtualization"
+    ],
+    "question": "Что такое гипервизор?",
+    "options": [
+      "Антивирус",
+      "Тип базы данных",
+      "Слой, запускающий и изолирующий виртуальные машины",
+      "Веб-сервер"
+    ],
+    "correctIndex": 2,
+    "explanation": "Гипервизор управляет VM и ресурсами хоста."
+  },
+  {
+    "id": "virt2",
+    "topics": [
+      "virtualization"
+    ],
+    "question": "Чем Type 1 отличается от Type 2 гипервизора?",
+    "options": [
+      "Type 2 быстрее всегда",
+      "Разницы нет",
+      "Type 1 только для Windows",
+      "Type 1 работает на железе напрямую, Type 2 — поверх ОС"
+    ],
+    "correctIndex": 3,
+    "explanation": "ESXi/Hyper-V Server/KVM ближе к Type 1; VirtualBox/Workstation — Type 2."
+  },
+  {
+    "id": "virt3",
+    "topics": [
+      "virtualization"
+    ],
+    "question": "Что дают snapshots?",
+    "options": [
+      "Быструю точку отката состояния VM",
+      "Ускорение сети",
+      "Бессрочный бэкап",
+      "Автоматический патчинг"
+    ],
+    "correctIndex": 0,
+    "explanation": "Снапшоты удобны, но не заменяют полноценные бэкапы."
+  },
+  {
+    "id": "virt4",
+    "topics": [
+      "virtualization"
+    ],
+    "question": "Что такое vCPU?",
+    "options": [
+      "Виртуальный CPU, выделяемый VM гипервизором",
+      "Кэш процессора",
+      "Физическое ядро всегда 1:1",
+      "Только поток в браузере"
+    ],
+    "correctIndex": 0,
+    "explanation": "vCPU планируется гипервизором на физические ядра."
+  },
+  {
+    "id": "kf1",
+    "topics": [
+      "kafka"
+    ],
+    "question": "Что такое topic в Kafka?",
+    "options": [
+      "Docker image",
+      "Таблица SQL",
+      "Категория/поток сообщений",
+      "Сертификат TLS"
+    ],
+    "correctIndex": 2,
+    "explanation": "Продюсеры пишут в topic, консьюмеры читают из него."
+  },
+  {
+    "id": "kf2",
+    "topics": [
+      "kafka"
+    ],
+    "question": "Зачем нужны partitions?",
+    "options": [
+      "Для DNS",
+      "Для шифрования",
+      "Для масштабирования и параллельной обработки",
+      "Для UI"
+    ],
+    "correctIndex": 2,
+    "explanation": "Партиции позволяют распределять нагрузку."
+  },
+  {
+    "id": "kf3",
+    "topics": [
+      "kafka"
+    ],
+    "question": "Что такое consumer group?",
+    "options": [
+      "Группа потребителей, делящих партиции топика",
+      "Кластер Zabbix",
+      "Список брокеров",
+      "Группа админов Linux"
+    ],
+    "correctIndex": 0,
+    "explanation": "Внутри группы партиция читается одним consumer."
+  },
+  {
+    "id": "kf4",
+    "topics": [
+      "kafka"
+    ],
+    "question": "Что означает offset?",
+    "options": [
+      "Позиция сообщения в партиции",
+      "Размер диска",
+      "Версия Java",
+      "Порт брокера"
+    ],
+    "correctIndex": 0,
+    "explanation": "Offset отслеживает прогресс чтения."
+  },
+  {
+    "id": "zb1",
+    "topics": [
+      "zabbix"
+    ],
+    "question": "Что такое Zabbix?",
+    "options": [
+      "Система мониторинга инфраструктуры и сервисов",
+      "CI/CD сервер",
+      "Текстовый редактор",
+      "СУБД"
+    ],
+    "correctIndex": 0,
+    "explanation": "Zabbix собирает метрики, строит триггеры и алерты."
+  },
+  {
+    "id": "zb2",
+    "topics": [
+      "zabbix"
+    ],
+    "question": "Что такое item в Zabbix?",
+    "options": [
+      "Сервер",
+      "Дашборд",
+      "Пользователь",
+      "Конкретная метрика/проверка"
+    ],
+    "correctIndex": 3,
+    "explanation": "Item определяет что и как собирать."
+  },
+  {
+    "id": "zb3",
+    "topics": [
+      "zabbix"
+    ],
+    "question": "Что делает trigger?",
+    "options": [
+      "Собирает метрики",
+      "Создаёт VM",
+      "Шифрует трафик",
+      "Переходит в проблему при выполнении условия"
+    ],
+    "correctIndex": 3,
+    "explanation": "Trigger оценивает данные item'ов."
+  },
+  {
+    "id": "zb4",
+    "topics": [
+      "zabbix"
+    ],
+    "question": "Чем активный агент отличается от пассивного?",
+    "options": [
+      "Пассивный сам инициирует соединение",
+      "Активный работает без сети",
+      "Разницы нет",
+      "Активный сам отправляет данные серверу/прокси"
+    ],
+    "correctIndex": 3,
+    "explanation": "В passive режиме сервер опрашивает агента."
+  },
+  {
+    "id": "wad1",
+    "topics": [
+      "windows-ad"
+    ],
+    "question": "Что такое Active Directory Domain Services?",
+    "options": [
+      "Браузер",
+      "Файловый сервер",
+      "Служба каталогов для управления пользователями, компьютерами и политиками",
+      "Гипервизор"
+    ],
+    "correctIndex": 2,
+    "explanation": "AD DS хранит объекты домена и обеспечивает аутентификацию/авторизацию."
+  },
+  {
+    "id": "wad2",
+    "topics": [
+      "windows-ad"
+    ],
+    "question": "Что такое Domain Controller?",
+    "options": [
+      "Роутер",
+      "Клиентский ПК",
+      "Сетевой принтер",
+      "Сервер, обслуживающий домен AD DS"
+    ],
+    "correctIndex": 3,
+    "explanation": "DC обрабатывает вход, GPO, репликацию каталога."
+  },
+  {
+    "id": "wad3",
+    "topics": [
+      "windows-ad"
+    ],
+    "question": "Для чего используется GPO?",
+    "options": [
+      "Сборки Docker image",
+      "Централизованного применения настроек/политик",
+      "Создания VLAN",
+      "Мониторинга Prometheus"
+    ],
+    "correctIndex": 1,
+    "explanation": "Group Policy применяет настройки к пользователям/компьютерам."
+  },
+  {
+    "id": "wad4",
+    "topics": [
+      "windows-ad"
+    ],
+    "question": "Что такое OU?",
+    "options": [
+      "Organizational Unit — контейнер для объектов в AD",
+      "Тип диска",
+      "Сетевой порт",
+      "DNS-запись"
+    ],
+    "correctIndex": 0,
+    "explanation": "OU помогает структурировать объекты и применять GPO."
+  },
+  {
+    "id": "pg1",
+    "topics": [
+      "postgresql"
+    ],
+    "question": "Что такое primary key?",
+    "options": [
+      "Внешний ключ",
+      "Уникальный идентификатор строки таблицы",
+      "Любой индекс",
+      "Пароль пользователя"
+    ],
+    "correctIndex": 1,
+    "explanation": "PRIMARY KEY обеспечивает уникальность и not null."
+  },
+  {
+    "id": "pg2",
+    "topics": [
+      "postgresql"
+    ],
+    "question": "Зачем нужны индексы?",
+    "options": [
+      "Заменяют backup",
+      "Сжимают таблицу автоматически",
+      "Ускоряют поиск/соединения по условию",
+      "Отключают транзакции"
+    ],
+    "correctIndex": 2,
+    "explanation": "Индекс ускоряет чтение ценой дополнительных затрат на запись/место."
+  },
+  {
+    "id": "pg3",
+    "topics": [
+      "postgresql"
+    ],
+    "question": "Что обеспечивает транзакция?",
+    "options": [
+      "Только ускорение",
+      "Удаление данных",
+      "Только репликацию",
+      "Атомарность группы операций (и свойства ACID)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Транзакция фиксирует изменения целиком или откатывает."
+  },
+  {
+    "id": "pg4",
+    "topics": [
+      "postgresql"
+    ],
+    "question": "Что показывает EXPLAIN ANALYZE?",
+    "options": [
+      "Схему сети",
+      "План выполнения и фактические метрики запроса",
+      "Размер диска",
+      "Список пользователей"
+    ],
+    "correctIndex": 1,
+    "explanation": "Помогает понять, почему запрос медленный."
+  },
+  {
+    "id": "c1",
+    "topics": [
+      "c-lang"
+    ],
+    "question": "Где обычно выделяется память при malloc?",
+    "options": [
+      "В регистре CPU",
+      "В heap",
+      "В ROM",
+      "В DNS"
+    ],
+    "correctIndex": 1,
+    "explanation": "malloc выделяет динамическую память в куче."
+  },
+  {
+    "id": "c2",
+    "topics": [
+      "c-lang"
+    ],
+    "question": "Что произойдёт при выходе за границы массива в C?",
+    "options": [
+      "Исключение всегда",
+      "Компилятор исправит в runtime",
+      "Неопределённое поведение",
+      "Автоматическое расширение массива"
+    ],
+    "correctIndex": 2,
+    "explanation": "В C нет встроенной проверки границ."
+  },
+  {
+    "id": "c3",
+    "topics": [
+      "c-lang"
+    ],
+    "question": "Что делает #include?",
+    "options": [
+      "Запускает программу",
+      "Создаёт поток",
+      "Подключает заголовок на этапе препроцессинга",
+      "Линкует библиотеку в runtime"
+    ],
+    "correctIndex": 2,
+    "explanation": "Препроцессор вставляет содержимое заголовка."
+  },
+  {
+    "id": "c4",
+    "topics": [
+      "c-lang"
+    ],
+    "question": "Как корректно освободить память, выделенную malloc?",
+    "options": [
+      "Ничего не делать",
+      "Закрыть файл",
+      "Вызвать delete",
+      "Вызвать free"
+    ],
+    "correctIndex": 3,
+    "explanation": "Каждому malloc должен соответствовать free."
+  },
+  {
+    "id": "cpp1",
+    "topics": [
+      "cpp"
+    ],
+    "question": "Что такое RAII?",
+    "options": [
+      "Привязка ресурса к времени жизни объекта",
+      "Режим компилятора",
+      "Сетевой протокол",
+      "Тип шаблона"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ресурс захватывается в конструкторе и освобождается в деструкторе."
+  },
+  {
+    "id": "cpp2",
+    "topics": [
+      "cpp"
+    ],
+    "question": "Какой умный указатель выражает единоличное владение?",
+    "options": [
+      "std::unique_ptr",
+      "std::weak_ptr",
+      "raw pointer",
+      "std::shared_ptr"
+    ],
+    "correctIndex": 0,
+    "explanation": "unique_ptr нельзя копировать (только перемещать)."
+  },
+  {
+    "id": "cpp3",
+    "topics": [
+      "cpp"
+    ],
+    "question": "Зачем виртуальный деструктор в базовом полиморфном классе?",
+    "options": [
+      "Чтобы включить шаблоны",
+      "Чтобы корректно уничтожать объект производного класса через base pointer",
+      "Чтобы ускорить код",
+      "Чтобы запретить наследование"
+    ],
+    "correctIndex": 1,
+    "explanation": "Без него удаление через Base* может привести к UB/утечкам."
+  },
+  {
+    "id": "cpp4",
+    "topics": [
+      "cpp"
+    ],
+    "question": "Что такое std::vector?",
+    "options": [
+      "Динамический массив",
+      "Поток",
+      "Связный список",
+      "Хеш-таблица"
+    ],
+    "correctIndex": 0,
+    "explanation": "vector хранит элементы непрерывно в памяти."
+  },
+  {
+    "id": "cs1",
+    "topics": [
+      "csharp"
+    ],
+    "question": "На какой платформе обычно работает C#?",
+    "options": [
+      "Только bare metal",
+      ".NET",
+      "Только в браузере",
+      "JVM"
+    ],
+    "correctIndex": 1,
+    "explanation": "C# компилируется в IL и выполняется в среде .NET."
+  },
+  {
+    "id": "cs2",
+    "topics": [
+      "csharp"
+    ],
+    "question": "Что делает async/await?",
+    "options": [
+      "Создаёт новый процесс",
+      "Ускоряет GC",
+      "Упрощает асинхронный код без блокировки потока ожиданием",
+      "Заменяет классы"
+    ],
+    "correctIndex": 2,
+    "explanation": "await асинхронно ожидает завершение задачи."
+  },
+  {
+    "id": "cs3",
+    "topics": [
+      "csharp"
+    ],
+    "question": "Что такое LINQ?",
+    "options": [
+      "Тип памяти",
+      "Веб-сервер",
+      "Средства запросов к коллекциям/данным в C#",
+      "СУБД"
+    ],
+    "correctIndex": 2,
+    "explanation": "LINQ позволяет писать декларативные запросы."
+  },
+  {
+    "id": "cs4",
+    "topics": [
+      "csharp"
+    ],
+    "question": "Чем value type отличается от reference type (базово)?",
+    "options": [
+      "Value type хранит значение, reference type — ссылку на объект",
+      "Reference type нельзя передавать",
+      "Разницы нет",
+      "Value type всегда в heap"
+    ],
+    "correctIndex": 0,
+    "explanation": "Структуры обычно value types, классы — reference types."
+  },
+  {
+    "id": "j1",
+    "topics": [
+      "java"
+    ],
+    "question": "Где выполняется Java-байткод?",
+    "options": [
+      "В GCC",
+      "Только в Windows kernel",
+      "В JVM",
+      "В браузере напрямую"
+    ],
+    "correctIndex": 2,
+    "explanation": "JVM исполняет/компилирует байткод."
+  },
+  {
+    "id": "j2",
+    "topics": [
+      "java"
+    ],
+    "question": "Что такое garbage collector в Java?",
+    "options": [
+      "Сборщик логов",
+      "Пакетный менеджер",
+      "Поток ввода",
+      "Механизм автоматического освобождения неиспользуемой памяти"
+    ],
+    "correctIndex": 3,
+    "explanation": "GC освобождает объекты, на которые нет ссылок."
+  },
+  {
+    "id": "j3",
+    "topics": [
+      "java"
+    ],
+    "question": "Чем checked exception отличается от unchecked?",
+    "options": [
+      "Разницы нет",
+      "Checked требует обработки/объявления, unchecked — нет",
+      "Checked только в C++",
+      "Unchecked нельзя ловить"
+    ],
+    "correctIndex": 1,
+    "explanation": "Checked исключения проверяются компилятором."
+  },
+  {
+    "id": "j4",
+    "topics": [
+      "java"
+    ],
+    "question": "Что делает Maven/Gradle?",
+    "options": [
+      "Запускают JVM внутри CPU",
+      "Управляют сборкой и зависимостями",
+      "Шифруют код",
+      "Создают БД"
+    ],
+    "correctIndex": 1,
+    "explanation": "Это системы сборки/управления зависимостями."
+  },
+  {
+    "id": "py1",
+    "topics": [
+      "python"
+    ],
+    "question": "Что такое виртуальное окружение (venv)?",
+    "options": [
+      "Виртуальная машина",
+      "Отдельный CPU",
+      "Изолированная среда зависимостей проекта",
+      "Docker контейнер"
+    ],
+    "correctIndex": 2,
+    "explanation": "venv изолирует пакеты проекта."
+  },
+  {
+    "id": "py2",
+    "topics": [
+      "python"
+    ],
+    "question": "Что делает list comprehension?",
+    "options": [
+      "Удаляет список",
+      "Запускает поток",
+      "Кратко создаёт список из выражения и цикла",
+      "Сортирует файл"
+    ],
+    "correctIndex": 2,
+    "explanation": "Например: [x*x for x in range(5)]."
+  },
+  {
+    "id": "py3",
+    "topics": [
+      "python"
+    ],
+    "question": "Какой тип ошибки ловит try/except?",
+    "options": [
+      "Синтаксические ошибки до запуска",
+      "Исключения времени выполнения",
+      "Ошибки DNS",
+      "Ошибки питания"
+    ],
+    "correctIndex": 1,
+    "explanation": "try/except обрабатывает исключения."
+  },
+  {
+    "id": "py4",
+    "topics": [
+      "python"
+    ],
+    "question": "Что такое pip?",
+    "options": [
+      "Интерпретатор",
+      "Менеджер пакетов Python",
+      "База данных",
+      "IDE"
+    ],
+    "correctIndex": 1,
+    "explanation": "pip устанавливает пакеты из PyPI/индексов."
+  },
+  {
+    "id": "rs1",
+    "topics": [
+      "rust"
+    ],
+    "question": "Что обеспечивает ownership в Rust?",
+    "options": [
+      "Отсутствие компиляции",
+      "Динамическую типизацию",
+      "Автоматический GC",
+      "Безопасное управление памятью без GC"
+    ],
+    "correctIndex": 3,
+    "explanation": "Владение и заимствование проверяются компилятором."
+  },
+  {
+    "id": "rs2",
+    "topics": [
+      "rust"
+    ],
+    "question": "Что означает borrow checker?",
+    "options": [
+      "Профилировщик CPU",
+      "Проверка правил ссылок/заимствований на этапе компиляции",
+      "Сборщик мусора",
+      "Проверка орфографии"
+    ],
+    "correctIndex": 1,
+    "explanation": "Borrow checker предотвращает data races/невалидные ссылки."
+  },
+  {
+    "id": "rs3",
+    "topics": [
+      "rust"
+    ],
+    "question": "Какой тип используется для обработчика ошибок без panic?",
+    "options": [
+      "Result<T, E>",
+      "String",
+      "Vec<T>",
+      "Option<T> только"
+    ],
+    "correctIndex": 0,
+    "explanation": "Result выражает успех или ошибку."
+  },
+  {
+    "id": "rs4",
+    "topics": [
+      "rust"
+    ],
+    "question": "Какая команда собирает проект Rust?",
+    "options": [
+      "cargo build",
+      "npm build",
+      "make rust",
+      "rustcman"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cargo — стандартный инструмент сборки/пакетов."
+  },
+  {
+    "id": "x861",
+    "topics": [
+      "x86-asm"
+    ],
+    "question": "Что делает инструкция MOV?",
+    "options": [
+      "Копирует данные из источника в приёмник",
+      "Вызывает функцию",
+      "Складывает числа",
+      "Сравнивает флаги"
+    ],
+    "correctIndex": 0,
+    "explanation": "MOV переносит значение (регистр/память/константа)."
+  },
+  {
+    "id": "x862",
+    "topics": [
+      "x86-asm"
+    ],
+    "question": "Для чего используется стек при вызове функции (cdecl, базово)?",
+    "options": [
+      "Для аргументов, адреса возврата и локальных данных",
+      "Для хранения видеодрайвера",
+      "Для компиляции C++",
+      "Для DNS-кэша"
+    ],
+    "correctIndex": 0,
+    "explanation": "Стек хранит return address, frame, локальные переменные."
+  },
+  {
+    "id": "x863",
+    "topics": [
+      "x86-asm"
+    ],
+    "question": "Что делает CMP?",
+    "options": [
+      "Пишет в порт",
+      "Сравнивает операнды и выставляет флаги",
+      "Останавливает CPU",
+      "Делит числа"
+    ],
+    "correctIndex": 1,
+    "explanation": "CMP вычитает логически (без сохранения результата) и ставит флаги."
+  },
+  {
+    "id": "x864",
+    "topics": [
+      "x86-asm"
+    ],
+    "question": "Какая инструкция обычно возвращает управление из функции?",
+    "options": [
+      "PUSH",
+      "JMP",
+      "RET",
+      "NOP"
+    ],
+    "correctIndex": 2,
+    "explanation": "RET берёт адрес возврата со стека."
+  },
+  {
+    "id": "ssl1",
+    "topics": [
+      "openssl"
+    ],
+    "question": "Что такое CSR?",
+    "options": [
+      "Запрос на подпись сертификата",
+      "Пароль от SSH",
+      "Приватный ключ",
+      "Готовый TLS-сертификат"
+    ],
+    "correctIndex": 0,
+    "explanation": "CSR содержит публичный ключ и данные субъекта для CA."
+  },
+  {
+    "id": "ssl2",
+    "topics": [
+      "openssl"
+    ],
+    "question": "Какой формат часто используется для текстового представления ключей/сертов?",
+    "options": [
+      "PEM",
+      "DOCX",
+      "CSV",
+      "MP4"
+    ],
+    "correctIndex": 0,
+    "explanation": "PEM — base64 с заголовками BEGIN/END."
+  },
+  {
+    "id": "ssl3",
+    "topics": [
+      "openssl"
+    ],
+    "question": "Почему приватный ключ нужно защищать?",
+    "options": [
+      "Он нужен только для красоты",
+      "Он публичный",
+      "Им можно подписывать/расшифровывать от имени владельца",
+      "Он заменяет сертификат"
+    ],
+    "correctIndex": 2,
+    "explanation": "Утечка приватного ключа компрометирует доверие."
+  },
+  {
+    "id": "ssl4",
+    "topics": [
+      "openssl"
+    ],
+    "question": "Что делает проверка цепочки сертификатов?",
+    "options": [
+      "Создаёт VPN",
+      "Подтверждает доверие к сертификату через CA/цепочку",
+      "Ускоряет TCP",
+      "Меняет порт"
+    ],
+    "correctIndex": 1,
+    "explanation": "Клиент проверяет подписи и доверенный корень."
+  },
+  {
+    "id": "ssh1",
+    "topics": [
+      "openssh"
+    ],
+    "question": "Что безопаснее для входа по SSH: пароль или ключ?",
+    "options": [
+      "Без аутентификации",
+      "Telnet",
+      "Ключ (при правильной защите)",
+      "Пароль 123456"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ключи устойчивее к перебору; приватный ключ нужно защищать passphrase."
+  },
+  {
+    "id": "ssh2",
+    "topics": [
+      "openssh"
+    ],
+    "question": "Какой файл на сервере настраивает sshd?",
+    "options": [
+      "/etc/hosts",
+      "~/.bashrc",
+      "/etc/ssh/sshd_config",
+      "/etc/passwd"
+    ],
+    "correctIndex": 2,
+    "explanation": "sshd_config управляет поведением SSH-сервера."
+  },
+  {
+    "id": "ssh3",
+    "topics": [
+      "openssh"
+    ],
+    "question": "Что делает ssh-agent?",
+    "options": [
+      "Хранит расшифрованные ключи в сессии для удобного использования",
+      "Мониторит CPU",
+      "Обновляет систему",
+      "Шифрует диск"
+    ],
+    "correctIndex": 0,
+    "explanation": "Agent избавляет от постоянного ввода passphrase."
+  },
+  {
+    "id": "ssh4",
+    "topics": [
+      "openssh"
+    ],
+    "question": "Зачем отключать PasswordAuthentication на сервере?",
+    "options": [
+      "Ускорить интернет",
+      "Снизить риск brute-force/перебора паролей",
+      "Включить root",
+      "Отключить логи"
+    ],
+    "correctIndex": 1,
+    "explanation": "После настройки ключей парольный вход часто отключают."
+  },
+  {
+    "id": "cs501",
+    "topics": [
+      "cs50"
+    ],
+    "question": "Какой язык используется в начале CS50 для понимания низкоуровневых основ?",
+    "options": [
+      "Java",
+      "Go",
+      "C",
+      "Rust"
+    ],
+    "correctIndex": 2,
+    "explanation": "CS50 начинает с C, чтобы показать память и основы."
+  },
+  {
+    "id": "cs502",
+    "topics": [
+      "cs50"
+    ],
+    "question": "Что такое алгоритмическая сложность (Big O) в контексте CS50?",
+    "options": [
+      "Размер файла",
+      "Количество строк кода",
+      "Скорость интернета",
+      "Оценка роста времени/памяти при росте входа"
+    ],
+    "correctIndex": 3,
+    "explanation": "Big O описывает масштабирование алгоритма."
+  },
+  {
+    "id": "cs503",
+    "topics": [
+      "cs50"
+    ],
+    "question": "Какая структура данных хранит пары ключ-значение?",
+    "options": [
+      "Хеш-таблица",
+      "Стек",
+      "Очередь",
+      "Массив фиксированный"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hash table даёт быстрый доступ по ключу в среднем."
+  },
+  {
+    "id": "cs504",
+    "topics": [
+      "cs50"
+    ],
+    "question": "Почему в CS50 важно понимать память?",
+    "options": [
+      "Чтобы избегать утечек, переполнений и понимать работу программ",
+      "Только для дизайна",
+      "Только для SQL",
+      "Это не важно"
+    ],
+    "correctIndex": 0,
+    "explanation": "Понимание памяти помогает писать корректный и безопасный код."
+  },
+  {
+    "id": "byx1",
+    "topics": [
+      "build-your-own-x"
+    ],
+    "question": "В чём смысл подхода Build Your Own X?",
+    "options": [
+      "Учиться, реализуя упрощённые версии реальных технологий",
+      "Только читать теорию",
+      "Копировать продакшн без понимания",
+      "Избегать практики"
+    ],
+    "correctIndex": 0,
+    "explanation": "Реализация своими руками глубже объясняет устройство систем."
+  },
+  {
+    "id": "byx2",
+    "topics": [
+      "build-your-own-x"
+    ],
+    "question": "Какой первый шаг разумен при проекте 'свой Git/DB/HTTP'?",
+    "options": [
+      "Определить минимальный MVP и маленькие итерации",
+      "Сразу писать всё",
+      "Пропустить тесты",
+      "Начать с оптимизаций"
+    ],
+    "correctIndex": 0,
+    "explanation": "Маленький рабочий прототип лучше большого незавершённого."
+  },
+  {
+    "id": "byx3",
+    "topics": [
+      "build-your-own-x"
+    ],
+    "question": "Почему важны тесты в таких проектах?",
+    "options": [
+      "Фиксируют поведение и защищают от регрессий",
+      "Не нужны",
+      "Они замедляют навсегда",
+      "Только для UI"
+    ],
+    "correctIndex": 0,
+    "explanation": "Тесты помогают развивать проект уверенно."
+  },
+  {
+    "id": "byx4",
+    "topics": [
+      "build-your-own-x"
+    ],
+    "question": "Что полезно делать после MVP?",
+    "options": [
+      "Удалить код",
+      "Игнорировать документацию",
+      "Добавлять фичи итерационно и сравнивать с реальными протоколами/системами",
+      "Переписать всё без причины"
+    ],
+    "correctIndex": 2,
+    "explanation": "Итерации и сравнение с реальными системами дают понимание."
+  },
+  {
+    "id": "oop1",
+    "topics": [
+      "oop"
+    ],
+    "question": "Что такое полиморфизм?",
+    "options": [
+      "Копирование объекта",
+      "Скрытие данных",
+      "Возможность работать с разными типами через общий интерфейс",
+      "Компиляция программы"
+    ],
+    "correctIndex": 2,
+    "explanation": "Полиморфизм позволяет вызывать разное поведение через один интерфейс."
+  },
+  {
+    "id": "oop2",
+    "topics": [
+      "oop"
+    ],
+    "question": "Зачем нужен виртуальный деструктор в C++?",
+    "options": [
+      "Для выделения памяти",
+      "Для корректного удаления производного объекта через указатель на базу",
+      "Для ускорения",
+      "Для запрета наследования"
+    ],
+    "correctIndex": 1,
+    "explanation": "Без него возможна утечка/некорректное разрушение."
+  },
+  {
+    "id": "oop3",
+    "topics": [
+      "oop"
+    ],
+    "question": "Суть паттерна Observer?",
+    "options": [
+      "Преобразует интерфейс",
+      "Скрывает сложность подсистемы",
+      "Подписчики получают уведомления об изменениях субъекта",
+      "Один объект создаётся один раз"
+    ],
+    "correctIndex": 2,
+    "explanation": "Observer реализует механизм подписки/уведомлений."
+  },
+  {
+    "id": "oop4",
+    "topics": [
+      "oop"
+    ],
+    "question": "Что делает паттерн Factory Method?",
+    "options": [
+      "Сортирует массив",
+      "Управляет памятью",
+      "Делегирует создание объектов подклассам/фабричному методу",
+      "Кэширует запросы"
+    ],
+    "correctIndex": 2,
+    "explanation": "Фабричный метод инкапсулирует создание."
+  },
+  {
+    "id": "kpo1",
+    "topics": [
+      "kpo"
+    ],
+    "question": "Что такое нефункциональные требования?",
+    "options": [
+      "Только UI-кнопки",
+      "Список классов",
+      "Коммиты git",
+      "Требования к качеству/ограничениям (производительность, безопасность и т.д.)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Нефункциональные требования описывают как система должна работать."
+  },
+  {
+    "id": "kpo2",
+    "topics": [
+      "kpo"
+    ],
+    "question": "Что такое регрессионное тестирование?",
+    "options": [
+      "Тестирование только новой фичи",
+      "Нагрузочный тест сети",
+      "Тестирование дизайна",
+      "Проверка, что новые изменения не сломали существующее поведение"
+    ],
+    "correctIndex": 3,
+    "explanation": "Регрессия ловит поломки старого функционала."
+  },
+  {
+    "id": "kpo3",
+    "topics": [
+      "kpo"
+    ],
+    "question": "Что означает SOLID-принцип SRP?",
+    "options": [
+      "Код должен быть без тестов",
+      "У класса должна быть одна причина для изменения",
+      "Наследование запрещено",
+      "Класс должен быть singleton"
+    ],
+    "correctIndex": 1,
+    "explanation": "Single Responsibility Principle."
+  },
+  {
+    "id": "kpo4",
+    "topics": [
+      "kpo"
+    ],
+    "question": "Зачем нужен code review?",
+    "options": [
+      "Увеличить число коммитов",
+      "Скрыть баги",
+      "Заменить тесты",
+      "Найти дефекты/улучшить качество и поделиться знанием"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ревью повышает качество и снижает риски."
+  },
+  {
+    "id": "ks1",
+    "topics": [
+      "ksis"
+    ],
+    "question": "Сколько бит в IPv4-адресе?",
+    "options": [
+      "16",
+      "128",
+      "64",
+      "32"
+    ],
+    "correctIndex": 3,
+    "explanation": "IPv4 использует 32-битный адрес."
+  },
+  {
+    "id": "ks2",
+    "topics": [
+      "ksis"
+    ],
+    "question": "Какой префикс обычно используется для IPv6 LAN?",
+    "options": [
+      "/24",
+      "/32",
+      "/64",
+      "/8"
+    ],
+    "correctIndex": 2,
+    "explanation": "/64 — стандартный префикс для IPv6 подсети."
+  },
+  {
+    "id": "ks3",
+    "topics": [
+      "ksis"
+    ],
+    "question": "Что делает ACL?",
+    "options": [
+      "Фильтрует трафик по правилам",
+      "Назначает MAC-адрес",
+      "Создаёт VLAN",
+      "Увеличивает скорость CPU"
+    ],
+    "correctIndex": 0,
+    "explanation": "ACL разрешает/запрещает пакеты по критериям."
+  },
+  {
+    "id": "ks4",
+    "topics": [
+      "ksis"
+    ],
+    "question": "Что означает неявное правило в конце ACL?",
+    "options": [
+      "permit any",
+      "log only",
+      "reroute",
+      "deny any (запретить всё остальное)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Если пакет не matched — он будет отклонён."
+  },
+  {
+    "id": "kt1",
+    "topics": [
+      "kt"
+    ],
+    "question": "Что такое алгоритм?",
+    "options": [
+      "Конечная последовательность шагов для решения задачи",
+      "База данных",
+      "Только код на C++",
+      "Любая программа"
+    ],
+    "correctIndex": 0,
+    "explanation": "Алгоритм должен быть определённым и конечным."
+  },
+  {
+    "id": "kt2",
+    "topics": [
+      "kt"
+    ],
+    "question": "Что такое компилятор?",
+    "options": [
+      "ОС",
+      "Программа, переводящая исходный код в исполняемый/промежуточный вид",
+      "Текстовый редактор",
+      "Браузер"
+    ],
+    "correctIndex": 1,
+    "explanation": "Компилятор выполняет трансляцию."
+  },
+  {
+    "id": "kt3",
+    "topics": [
+      "kt"
+    ],
+    "question": "Что такое API?",
+    "options": [
+      "Тип памяти",
+      "Сетевой кабель",
+      "Файл отчёта",
+      "Интерфейс взаимодействия программ/компонентов"
+    ],
+    "correctIndex": 3,
+    "explanation": "API задаёт способы вызова и обмена данными."
+  },
+  {
+    "id": "kt4",
+    "topics": [
+      "kt"
+    ],
+    "question": "Зачем нужна отладка?",
+    "options": [
+      "Найти и исправить ошибки в программе",
+      "Ускорить интернет",
+      "Создать БД",
+      "Сжать файл"
+    ],
+    "correctIndex": 0,
+    "explanation": "Отладка локализует причину неправильного поведения."
+  },
+  {
+    "id": "tv1",
+    "topics": [
+      "tvims"
+    ],
+    "question": "Чему равна вероятность достоверного события?",
+    "options": [
+      "1",
+      "-1",
+      "0",
+      "0.5"
+    ],
+    "correctIndex": 0,
+    "explanation": "Достоверное событие происходит всегда."
+  },
+  {
+    "id": "tv2",
+    "topics": [
+      "tvims"
+    ],
+    "question": "Формула условной вероятности P(A|B)?",
+    "options": [
+      "P(A)+P(B)",
+      "P(B)/P(A∩B)",
+      "P(A∩B)/P(B)",
+      "P(A)-P(B)"
+    ],
+    "correctIndex": 2,
+    "explanation": "При условии B>0."
+  },
+  {
+    "id": "tv3",
+    "topics": [
+      "tvims"
+    ],
+    "question": "Что показывает дисперсия?",
+    "options": [
+      "Среднее значение",
+      "Максимум",
+      "Медиану всегда",
+      "Меру разброса случайной величины"
+    ],
+    "correctIndex": 3,
+    "explanation": "Дисперсия — средний квадрат отклонения от матожидания."
+  },
+  {
+    "id": "tv4",
+    "topics": [
+      "tvims"
+    ],
+    "question": "Какая теорема помогает пересчитывать вероятность гипотезы после наблюдения?",
+    "options": [
+      "Теорема Пифагора",
+      "Формула Герона",
+      "Закон Ома",
+      "Формула Байеса"
+    ],
+    "correctIndex": 3,
+    "explanation": "Байес обновляет P(H|A)."
+  },
+  {
+    "id": "cos1",
+    "topics": [
+      "cos"
+    ],
+    "question": "Что утверждает теорема Найквиста?",
+    "options": [
+      "Частота дискретизации должна быть не меньше удвоенной максимальной частоты сигнала",
+      "Сигнал нельзя оцифровать",
+      "Частота не важна",
+      "Нужно сэмплировать как можно реже"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fs >= 2*Fmax."
+  },
+  {
+    "id": "cos2",
+    "topics": [
+      "cos"
+    ],
+    "question": "Что такое алиасинг?",
+    "options": [
+      "Фильтрация шума",
+      "Искажение спектра из-за недостаточной частоты дискретизации",
+      "Усиление сигнала",
+      "Сжатие файла"
+    ],
+    "correctIndex": 1,
+    "explanation": "Высокие частоты накладываются на низкие."
+  },
+  {
+    "id": "cos3",
+    "topics": [
+      "cos"
+    ],
+    "question": "Что делает FFT?",
+    "options": [
+      "Быстро вычисляет дискретное преобразование Фурье",
+      "Сжимает изображение",
+      "Шифрует данные",
+      "Измеряет ток"
+    ],
+    "correctIndex": 0,
+    "explanation": "FFT переводит сигнал в частотную область."
+  },
+  {
+    "id": "cos4",
+    "topics": [
+      "cos"
+    ],
+    "question": "Для чего применяют low-pass фильтр?",
+    "options": [
+      "Для усиления высоких частот",
+      "Для изменения кодировки",
+      "Для подавления высоких частот",
+      "Для сортировки массива"
+    ],
+    "correctIndex": 2,
+    "explanation": "ФНЧ пропускает низкие частоты."
+  },
+  {
+    "id": "pov1",
+    "topics": [
+      "povs"
+    ],
+    "question": "Что такое виртуальная память?",
+    "options": [
+      "Файл подкачки на диске без MMU",
+      "Механизм абстракции памяти с отображением виртуальных адресов на физические",
+      "Только кэш CPU",
+      "Регистр процессора"
+    ],
+    "correctIndex": 1,
+    "explanation": "Позволяет изолировать процессы и расширять адресное пространство."
+  },
+  {
+    "id": "pov2",
+    "topics": [
+      "povs"
+    ],
+    "question": "Что такое deadlock?",
+    "options": [
+      "Взаимная блокировка процессов, ожидающих ресурсы друг друга",
+      "Переполнение стека",
+      "Быстрый запуск процесса",
+      "Ошибка компиляции"
+    ],
+    "correctIndex": 0,
+    "explanation": "Классически нужны 4 условия Коффмана."
+  },
+  {
+    "id": "pov3",
+    "topics": [
+      "povs"
+    ],
+    "question": "Зачем нужен планировщик ОС?",
+    "options": [
+      "Рисовать UI",
+      "Распределять CPU между задачами",
+      "Компилировать код",
+      "Шифровать диск"
+    ],
+    "correctIndex": 1,
+    "explanation": "Scheduler выбирает, какой поток/процесс выполнять."
+  },
+  {
+    "id": "pov4",
+    "topics": [
+      "povs"
+    ],
+    "question": "Что такое системный вызов?",
+    "options": [
+      "Интерфейс запроса услуги ядра из user-space",
+      "HTTP-запрос",
+      "Сигнал BIOS",
+      "Вызов функции в JS"
+    ],
+    "correctIndex": 0,
+    "explanation": "syscall переключает выполнение в режим ядра."
+  },
+  {
+    "id": "vt1",
+    "topics": [
+      "vt"
+    ],
+    "question": "Что такое дополнительный код?",
+    "options": [
+      "Хеш пароля",
+      "Кодировка UTF-8",
+      "Код Хаффмана",
+      "Способ представления отрицательных чисел в двоичной системе"
+    ],
+    "correctIndex": 3,
+    "explanation": "Упрощает выполнение арифметики со знаковыми числами."
+  },
+  {
+    "id": "vt2",
+    "topics": [
+      "vt"
+    ],
+    "question": "Какое устройство выполняет арифметико-логические операции?",
+    "options": [
+      "SSD",
+      "Монитор",
+      "Кэш",
+      "АЛУ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ALУ — часть CPU."
+  },
+  {
+    "id": "vt3",
+    "topics": [
+      "vt"
+    ],
+    "question": "Что такое триггер?",
+    "options": [
+      "Язык программирования",
+      "Протокол",
+      "Тип сети",
+      "Элемент памяти на 1 бит с двумя устойчивыми состояниями"
+    ],
+    "correctIndex": 3,
+    "explanation": "Триггеры используются в регистрах и счётчиках."
+  },
+  {
+    "id": "vt4",
+    "topics": [
+      "vt"
+    ],
+    "question": "Что такое прерывание?",
+    "options": [
+      "Ошибка синтаксиса",
+      "Сигнал, заставляющий CPU переключиться на обработчик события",
+      "Формат файла",
+      "Тип сортировки"
+    ],
+    "correctIndex": 1,
+    "explanation": "Прерывания обрабатывают события от устройств/ПО."
+  },
+  {
+    "id": "ibg1",
+    "topics": [
+      "ibg"
+    ],
+    "question": "Что означает принцип CIA в ИБ?",
+    "options": [
+      "Control, Install, Access",
+      "Confidentiality, Integrity, Availability",
+      "CPU, IO, API",
+      "Code, Input, Array"
+    ],
+    "correctIndex": 1,
+    "explanation": "Три базовых свойства информационной безопасности."
+  },
+  {
+    "id": "ibg2",
+    "topics": [
+      "ibg"
+    ],
+    "question": "Что такое MFA?",
+    "options": [
+      "Многофакторная аутентификация",
+      "Тип шифра",
+      "Сжатие файлов",
+      "Сетевой протокол"
+    ],
+    "correctIndex": 0,
+    "explanation": "Использует несколько факторов подтверждения личности."
+  },
+  {
+    "id": "ibg3",
+    "topics": [
+      "ibg"
+    ],
+    "question": "Что такое коллизия норм в праве?",
+    "options": [
+      "Ошибка компилятора",
+      "Хеш-коллизия",
+      "Противоречие между нормами, регулирующими одно отношение",
+      "Сетевой конфликт IP"
+    ],
+    "correctIndex": 2,
+    "explanation": "Разрешается по иерархии, времени, специальности."
+  },
+  {
+    "id": "ibg4",
+    "topics": [
+      "ibg"
+    ],
+    "question": "Какой принцип ограничивает права пользователя минимально необходимыми?",
+    "options": [
+      "Open access",
+      "Root for all",
+      "Least privilege",
+      "Shared password"
+    ],
+    "correctIndex": 2,
+    "explanation": "Минимальные привилегии снижают ущерб при компрометации."
+  },
+  {
+    "id": "rp1",
+    "topics": [
+      "rpodmp"
+    ],
+    "question": "Что такое жизненный цикл Activity/экрана?",
+    "options": [
+      "Жизненный цикл БД",
+      "Последовательность состояний экрана от создания до уничтожения",
+      "Сетевой handshake",
+      "CI pipeline"
+    ],
+    "correctIndex": 1,
+    "explanation": "Нужно корректно обрабатывать поворот, фон, восстановление."
+  },
+  {
+    "id": "rp2",
+    "topics": [
+      "rpodmp"
+    ],
+    "question": "Почему нельзя хранить секреты в коде мобильного приложения?",
+    "options": [
+      "Код можно декомпилировать/извлечь",
+      "Это ускоряет приложение",
+      "Это улучшает UX",
+      "Так требует Git"
+    ],
+    "correctIndex": 0,
+    "explanation": "Секреты должны храниться безопасно на сервере/в защищённом хранилище."
+  },
+  {
+    "id": "rp3",
+    "topics": [
+      "rpodmp"
+    ],
+    "question": "Что такое MVVM?",
+    "options": [
+      "Паттерн разделения Model-View-ViewModel",
+      "СУБД",
+      "Тип теста",
+      "Протокол сети"
+    ],
+    "correctIndex": 0,
+    "explanation": "Упрощает тестирование и разделение UI/логики."
+  },
+  {
+    "id": "rp4",
+    "topics": [
+      "rpodmp"
+    ],
+    "question": "Зачем обрабатывать офлайн-режим?",
+    "options": [
+      "Для ускорения компиляции",
+      "Мобильная сеть нестабильна; приложение должно вести себя предсказуемо",
+      "Это не нужно",
+      "Чтобы отключить БД"
+    ],
+    "correctIndex": 1,
+    "explanation": "Кэш/очередь запросов улучшают UX."
+  },
+  {
+    "id": "c-b-01",
+    "topics": [
+      "c-basics"
+    ],
+    "question": "Что такое integer promotion в C?",
+    "options": [
+      "Оптимизация компилятора",
+      "Выделение памяти под int",
+      "Преобразование int в double",
+      "Автоматическое расширение маленьких целых типов (char/short) до int/unsigned int в выражениях"
+    ],
+    "correctIndex": 3,
+    "explanation": "В выражениях small integer types обычно поднимаются до int/unsigned int."
+  },
+  {
+    "id": "c-b-02",
+    "topics": [
+      "c-basics"
+    ],
+    "question": "Что делает директива #define?",
+    "options": [
+      "Линкует библиотеку",
+      "Создаёт переменную в рантайме",
+      "Выделяет память на стеке",
+      "Выполняет текстовую подстановку на этапе препроцессинга"
+    ],
+    "correctIndex": 3,
+    "explanation": "Макросы обрабатываются препроцессором до компиляции."
+  },
+  {
+    "id": "c-p-01",
+    "topics": [
+      "c-pointers-memory"
+    ],
+    "question": "Что означает, что массив 'decay' в указатель?",
+    "options": [
+      "Размер массива теряется в sizeof всегда",
+      "Массив копируется по значению",
+      "Массив удаляется из памяти",
+      "В большинстве выражений имя массива превращается в указатель на первый элемент"
+    ],
+    "correctIndex": 3,
+    "explanation": "При передаче в функцию/в выражениях массив обычно преобразуется к указателю на элемент."
+  },
+  {
+    "id": "c-p-02",
+    "topics": [
+      "c-pointers-memory"
+    ],
+    "question": "Какая ошибка относится к undefined behavior?",
+    "options": [
+      "Обращение к памяти после free (use-after-free)",
+      "Возврат 0 из main",
+      "Чтение существующей локальной переменной",
+      "Проверка NULL перед free"
+    ],
+    "correctIndex": 0,
+    "explanation": "Use-after-free — неопределённое поведение."
+  },
+  {
+    "id": "c-s-01",
+    "topics": [
+      "c-structs-unions-enums"
+    ],
+    "question": "Чем union отличается от struct?",
+    "options": [
+      "Поля union разделяют одну и ту же память",
+      "В union нельзя хранить int",
+      "struct не может содержать указатели",
+      "union всегда больше struct"
+    ],
+    "correctIndex": 0,
+    "explanation": "В union все члены накладываются на одну область памяти."
+  },
+  {
+    "id": "c-s-02",
+    "topics": [
+      "c-structs-unions-enums"
+    ],
+    "question": "Что такое flexible array member?",
+    "options": [
+      "Массив фиксированного размера",
+      "Указатель на функцию",
+      "Последний член struct без указанного размера (C99), память выделяется отдельно",
+      "Поле union"
+    ],
+    "correctIndex": 2,
+    "explanation": "FAM позволяет хранить данные переменной длины сразу после struct."
+  },
+  {
+    "id": "c-f-01",
+    "topics": [
+      "c-files-build"
+    ],
+    "question": "Какие основные этапы сборки C-программы?",
+    "options": [
+      "Парсинг и GC",
+      "Препроцессинг, компиляция, ассемблирование, линковка",
+      "Интерпретация и выполнение",
+      "Только компиляция"
+    ],
+    "correctIndex": 1,
+    "explanation": "Обычно: preprocess -> compile -> assemble -> link."
+  },
+  {
+    "id": "c-f-02",
+    "topics": [
+      "c-files-build"
+    ],
+    "question": "Зачем нужны include guards / #pragma once?",
+    "options": [
+      "Чтобы отключить оптимизации",
+      "Чтобы ускорить CPU",
+      "Чтобы выделить память",
+      "Чтобы не включать заголовок повторно"
+    ],
+    "correctIndex": 3,
+    "explanation": "Защищают от двойного включения заголовков."
+  },
+  {
+    "id": "c-i-01",
+    "topics": [
+      "c-interview"
+    ],
+    "question": "Почему strlen может быть опасен для небезопасных данных?",
+    "options": [
+      "Он освобождает память",
+      "Он ищет нулевой байт и может выйти за границы буфера, если его нет",
+      "Он всегда медленный",
+      "Он работает только с UTF-8"
+    ],
+    "correctIndex": 1,
+    "explanation": "strlen зависит от '\u0000'; без терминатора возможен выход за пределы буфера."
+  },
+  {
+    "id": "c-i-02",
+    "topics": [
+      "c-interview"
+    ],
+    "question": "Чем memcpy отличается от memmove?",
+    "options": [
+      "memcpy всегда медленнее",
+      "memmove корректно работает при перекрытии областей, memcpy — нет",
+      "Разницы нет",
+      "memmove выделяет память"
+    ],
+    "correctIndex": 1,
+    "explanation": "Для перекрывающихся областей нужен memmove."
+  },
+  {
+    "id": "cpp-b-01",
+    "topics": [
+      "cpp-basics-oop"
+    ],
+    "question": "Зачем нужен виртуальный деструктор?",
+    "options": [
+      "Чтобы при удалении через указатель на базовый класс корректно вызывался деструктор наследника",
+      "Для копирования объекта",
+      "Чтобы запретить наследование",
+      "Для ускорения"
+    ],
+    "correctIndex": 0,
+    "explanation": "Без виртуального деструктора удаление производного через base* даёт UB/утечки."
+  },
+  {
+    "id": "cpp-b-02",
+    "topics": [
+      "cpp-basics-oop"
+    ],
+    "question": "Что такое slicing?",
+    "options": [
+      "Разделение файла",
+      "Оптимизация компилятора",
+      "Потеря части производного объекта при копировании в базовый по значению",
+      "Нарезка строки"
+    ],
+    "correctIndex": 2,
+    "explanation": "При копировании Derived в Base по значению поля Derived теряются."
+  },
+  {
+    "id": "cpp-r-01",
+    "topics": [
+      "cpp-raii-memory"
+    ],
+    "question": "Что такое RAII?",
+    "options": [
+      "Привязка владения ресурсом к времени жизни объекта",
+      "Модель многопоточности",
+      "Тип контейнера",
+      "Способ компиляции"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ресурс захватывается в конструкторе и освобождается в деструкторе."
+  },
+  {
+    "id": "cpp-r-02",
+    "topics": [
+      "cpp-raii-memory"
+    ],
+    "question": "Почему std::move не перемещает сам по себе?",
+    "options": [
+      "Он удаляет объект",
+      "Он лишь приводит объект к rvalue, чтобы мог быть вызван move-конструктор/оператор",
+      "Он копирует байты",
+      "Он блокирует поток"
+    ],
+    "correctIndex": 1,
+    "explanation": "move — это cast; реальное перемещение выполняет move-ctor/move-assignment."
+  },
+  {
+    "id": "cpp-s-01",
+    "topics": [
+      "cpp-stl-templates"
+    ],
+    "question": "Почему итераторы vector могут инвалидироваться?",
+    "options": [
+      "Из-за namespace",
+      "Потому что vector всегда связный список",
+      "После перераспределения памяти или некоторых вставок/удалений",
+      "Из-за const"
+    ],
+    "correctIndex": 2,
+    "explanation": "Реаллокация/изменение структуры вектора инвалидирует итераторы/указатели/ссылки."
+  },
+  {
+    "id": "cpp-s-02",
+    "topics": [
+      "cpp-stl-templates"
+    ],
+    "question": "Чем unordered_map отличается от map?",
+    "options": [
+      "Разницы нет",
+      "map быстрее всегда",
+      "unordered_map обычно на хеше (O(1) среднее), map — дерево (O(log n), порядок)",
+      "unordered_map сохраняет сортировку"
+    ],
+    "correctIndex": 2,
+    "explanation": "map упорядочен, unordered_map основан на хеш-таблице."
+  },
+  {
+    "id": "cpp-m-01",
+    "topics": [
+      "cpp-modern-concurrency"
+    ],
+    "question": "Что защищает std::mutex?",
+    "options": [
+      "Критическую секцию от одновременного доступа потоков",
+      "Память от утечек",
+      "Компиляцию",
+      "Сеть"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mutex обеспечивает взаимное исключение."
+  },
+  {
+    "id": "cpp-m-02",
+    "topics": [
+      "cpp-modern-concurrency"
+    ],
+    "question": "Что такое data race?",
+    "options": [
+      "Deadlock",
+      "Одновременный доступ к одной памяти из потоков без синхронизации, при этом хотя бы один пишет",
+      "Медленный код",
+      "Любая гонка потоков"
+    ],
+    "correctIndex": 1,
+    "explanation": "Data race в C++ — UB; нужна синхронизация/атомики."
+  },
+  {
+    "id": "cpp-i-01",
+    "topics": [
+      "cpp-interview"
+    ],
+    "question": "Когда выбирать unique_ptr, а когда shared_ptr?",
+    "options": [
+      "shared_ptr всегда лучше",
+      "unique_ptr только для массивов",
+      "unique_ptr по умолчанию для единственного владельца; shared_ptr когда нужно разделяемое владение",
+      "Разницы нет"
+    ],
+    "correctIndex": 2,
+    "explanation": "unique_ptr проще и дешевле; shared_ptr имеет overhead счётчика."
+  },
+  {
+    "id": "cpp-i-02",
+    "topics": [
+      "cpp-interview"
+    ],
+    "question": "Что такое Rule of 5?",
+    "options": [
+      "5 стадий компиляции",
+      "5 типов контейнеров",
+      "Если вручную определяешь деструктор/копирование/перемещение — нужно корректно определить 5 специальных функций",
+      "Правило про 5 потоков"
+    ],
+    "correctIndex": 2,
+    "explanation": "Copy/move ctor, copy/move assignment, destructor."
+  },
+  {
+    "id": "cs-b-01",
+    "topics": [
+      "csharp-basics-types"
+    ],
+    "question": "Чем value type отличается от reference type в C#?",
+    "options": [
+      "Reference type нельзя передавать",
+      "Value type всегда в куче",
+      "Value type хранит значение, reference type хранит ссылку на объект",
+      "Разницы нет"
+    ],
+    "correctIndex": 2,
+    "explanation": "struct/enum — value types; class/record class/array — reference types."
+  },
+  {
+    "id": "cs-b-02",
+    "topics": [
+      "csharp-basics-types"
+    ],
+    "question": "Что такое boxing?",
+    "options": [
+      "Упаковка NuGet",
+      "Сериализация JSON",
+      "Преобразование value type в object/interface с размещением в куче",
+      "Удаление объекта"
+    ],
+    "correctIndex": 2,
+    "explanation": "Boxing создаёт объект-обёртку для value type."
+  },
+  {
+    "id": "cs-o-01",
+    "topics": [
+      "csharp-oop-generics"
+    ],
+    "question": "Чем interface отличается от abstract class?",
+    "options": [
+      "Разницы нет",
+      "Abstract class нельзя наследовать",
+      "Interface задаёт контракт (может иметь default impl), abstract class может хранить состояние и частичную реализацию",
+      "Interface хранит поля всегда"
+    ],
+    "correctIndex": 2,
+    "explanation": "Выбор зависит от контракта vs общей базы/состояния."
+  },
+  {
+    "id": "cs-o-02",
+    "topics": [
+      "csharp-oop-generics"
+    ],
+    "question": "Что означает deferred execution в LINQ?",
+    "options": [
+      "Запрос выполняется при перечислении результата, а не в момент создания",
+      "Запрос выполняется в другом процессе",
+      "Выполняется только async",
+      "LINQ не выполняется"
+    ],
+    "correctIndex": 0,
+    "explanation": "Многие LINQ-операторы ленивые."
+  },
+  {
+    "id": "cs-a-01",
+    "topics": [
+      "csharp-async-memory"
+    ],
+    "question": "Что делает await?",
+    "options": [
+      "Блокирует поток",
+      "Создаёт новый процесс",
+      "Асинхронно ожидает завершение операции, не блокируя поток как правило",
+      "Отключает GC"
+    ],
+    "correctIndex": 2,
+    "explanation": "await позволяет продолжить выполнение после завершения Task."
+  },
+  {
+    "id": "cs-a-02",
+    "topics": [
+      "csharp-async-memory"
+    ],
+    "question": "Зачем нужен IDisposable?",
+    "options": [
+      "Для явного освобождения неуправляемых/внешних ресурсов",
+      "Для ускорения GC",
+      "Для сериализации",
+      "Для LINQ"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dispose освобождает ресурсы детерминированно."
+  },
+  {
+    "id": "cs-d-01",
+    "topics": [
+      "csharp-dotnet-tooling"
+    ],
+    "question": "Для чего нужен файл csproj?",
+    "options": [
+      "Описывает проект: SDK, зависимости, настройки сборки",
+      "Хранит секреты",
+      "Хранит данные БД",
+      "Запускает тесты сам по себе"
+    ],
+    "correctIndex": 0,
+    "explanation": "csproj — файл проекта MSBuild/SDK-style."
+  },
+  {
+    "id": "cs-d-02",
+    "topics": [
+      "csharp-dotnet-tooling"
+    ],
+    "question": "Что такое DI в ASP.NET Core?",
+    "options": [
+      "Система логирования",
+      "База данных",
+      "Профилировщик",
+      "Встроенный механизм внедрения зависимостей через контейнер сервисов"
+    ],
+    "correctIndex": 3,
+    "explanation": "Сервисы регистрируются в контейнере и внедряются через конструкторы и т.п."
+  },
+  {
+    "id": "cs-i-01",
+    "topics": [
+      "csharp-interview"
+    ],
+    "question": "Чем Task отличается от ValueTask?",
+    "options": [
+      "Разницы нет",
+      "ValueTask может избежать аллокации в hot path при синхронном завершении",
+      "Task нельзя await",
+      "ValueTask всегда медленнее"
+    ],
+    "correctIndex": 1,
+    "explanation": "ValueTask используют осторожно в оптимизационных сценариях."
+  },
+  {
+    "id": "cs-i-02",
+    "topics": [
+      "csharp-interview"
+    ],
+    "question": "Почему async void опасен?",
+    "options": [
+      "Он не компилируется",
+      "Он быстрее",
+      "Он блокирует GC",
+      "Исключения сложно обработать и его нельзя нормально ожидать"
+    ],
+    "correctIndex": 3,
+    "explanation": "async void допустим в основном для event handlers."
+  },
+  {
+    "id": "jv-b-01",
+    "topics": [
+      "java-basics-oop"
+    ],
+    "question": "В чём контракт equals/hashCode?",
+    "options": [
+      "hashCode должен быть уникальным всегда",
+      "Контракт не важен",
+      "equals нельзя переопределять",
+      "Если объекты равны по equals, hashCode должен быть одинаковым"
+    ],
+    "correctIndex": 3,
+    "explanation": "Нарушение ломает HashMap/HashSet."
+  },
+  {
+    "id": "jv-b-02",
+    "topics": [
+      "java-basics-oop"
+    ],
+    "question": "Чем interface отличается от abstract class в Java?",
+    "options": [
+      "Abstract class нельзя наследовать",
+      "Interface — контракт (множественная реализация), abstract class — базовый класс с состоянием/частичной реализацией",
+      "Interface может иметь поля экземпляра",
+      "Разницы нет"
+    ],
+    "correctIndex": 1,
+    "explanation": "Класс может реализовать несколько интерфейсов."
+  },
+  {
+    "id": "jv-c-01",
+    "topics": [
+      "java-collections-generics"
+    ],
+    "question": "Почему HashMap требует корректный hashCode?",
+    "options": [
+      "Только для String",
+      "HashMap не использует hashCode",
+      "hashCode нужен только для сортировки",
+      "По hashCode выбирается bucket; плохой hashCode ломает поиск/распределение"
+    ],
+    "correctIndex": 3,
+    "explanation": "Равные объекты должны иметь одинаковый hashCode."
+  },
+  {
+    "id": "jv-c-02",
+    "topics": [
+      "java-collections-generics"
+    ],
+    "question": "Что такое type erasure?",
+    "options": [
+      "Сжатие классов",
+      "Удаление объектов GC",
+      "Оптимизация JIT",
+      "Стирание generic-типов на этапе выполнения (в bytecode остаются raw-типы)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Generics в Java в основном compile-time механизм."
+  },
+  {
+    "id": "jv-j-01",
+    "topics": [
+      "java-jvm-memory-gc"
+    ],
+    "question": "Что хранится в heap JVM?",
+    "options": [
+      "Только bytecode",
+      "Объекты и массивы",
+      "Только stack frames",
+      "Локальные примитивы методов всегда"
+    ],
+    "correctIndex": 1,
+    "explanation": "Heap — общая память для объектов, управляемая GC."
+  },
+  {
+    "id": "jv-j-02",
+    "topics": [
+      "java-jvm-memory-gc"
+    ],
+    "question": "Что делает JIT?",
+    "options": [
+      "Проверяет hashCode",
+      "Удаляет классы",
+      "Компилирует горячий bytecode в машинный код во время выполнения",
+      "Собирает мусор"
+    ],
+    "correctIndex": 2,
+    "explanation": "JIT ускоряет часто выполняемый код."
+  },
+  {
+    "id": "jv-t-01",
+    "topics": [
+      "java-concurrency-build"
+    ],
+    "question": "Чем volatile отличается от synchronized?",
+    "options": [
+      "volatile даёт видимость/ordering для переменной, но не атомарность составных операций",
+      "synchronized только для чтения",
+      "volatile блокирует монитор",
+      "Разницы нет"
+    ],
+    "correctIndex": 0,
+    "explanation": "Для инкремента/чек-then-act нужен synchronized/atomic."
+  },
+  {
+    "id": "jv-t-02",
+    "topics": [
+      "java-concurrency-build"
+    ],
+    "question": "Зачем нужен ExecutorService?",
+    "options": [
+      "Создаёт jar",
+      "Компилирует код",
+      "Управляет пулом потоков и выполнением задач",
+      "Заменяет GC"
+    ],
+    "correctIndex": 2,
+    "explanation": "Пул потоков снижает overhead создания потоков."
+  },
+  {
+    "id": "jv-i-01",
+    "topics": [
+      "java-interview"
+    ],
+    "question": "Что такое happens-before?",
+    "options": [
+      "Порядок сборки Maven",
+      "Очередь GC",
+      "Гарантия JMM о видимости/порядке между действиями в разных потоках",
+      "Сортировка коллекций"
+    ],
+    "correctIndex": 2,
+    "explanation": "Без happens-before видимость изменений не гарантирована."
+  },
+  {
+    "id": "jv-i-02",
+    "topics": [
+      "java-interview"
+    ],
+    "question": "Когда использовать ConcurrentHashMap?",
+    "options": [
+      "Когда нужен порядок вставки всегда",
+      "Когда нужна потокобезопасная map с хорошей конкурентностью",
+      "Всегда вместо HashMap",
+      "Когда ключи null обязательны"
+    ],
+    "correctIndex": 1,
+    "explanation": "ConcurrentHashMap подходит для конкурентного доступа."
+  },
+  {
+    "id": "py-b-01",
+    "topics": [
+      "python-basics"
+    ],
+    "question": "Что такое mutable и immutable в Python?",
+    "options": [
+      "Mutable всегда быстрее",
+      "Разницы нет",
+      "Immutable хранится только в куче",
+      "Mutable можно изменить после создания, immutable — нет"
+    ],
+    "correctIndex": 3,
+    "explanation": "list/dict/set mutable; int/str/tuple immutable."
+  },
+  {
+    "id": "py-b-02",
+    "topics": [
+      "python-basics"
+    ],
+    "question": "Почему нельзя использовать [] как default-аргумент?",
+    "options": [
+      "Список создаётся один раз при определении функции и переиспользуется",
+      "Python не поддерживает списки",
+      "Список копируется каждый раз",
+      "Это синтаксическая ошибка"
+    ],
+    "correctIndex": 0,
+    "explanation": "Используй None и создавай список внутри функции."
+  },
+  {
+    "id": "py-o-01",
+    "topics": [
+      "python-oop-modules"
+    ],
+    "question": "Что такое MRO?",
+    "options": [
+      "Порядок разрешения методов при множественном наследовании",
+      "Режим оптимизации",
+      "Менеджер ресурсов объекта",
+      "Тип исключения"
+    ],
+    "correctIndex": 0,
+    "explanation": "Python использует C3 linearization."
+  },
+  {
+    "id": "py-o-02",
+    "topics": [
+      "python-oop-modules"
+    ],
+    "question": "Что делает dataclass?",
+    "options": [
+      "Создаёт модуль",
+      "Ускоряет GIL",
+      "Компилирует в C",
+      "Генерирует boilerplate (__init__, __repr__, eq и др.) для классов данных"
+    ],
+    "correctIndex": 3,
+    "explanation": "dataclass удобен для контейнеров данных."
+  },
+  {
+    "id": "py-t-01",
+    "topics": [
+      "python-typing-async"
+    ],
+    "question": "Зачем нужны type hints?",
+    "options": [
+      "Чтобы заменить тесты",
+      "Чтобы ускорить интерпретатор",
+      "Чтобы отключить исключения",
+      "Для читаемости и статической проверки (mypy/pyright), не для обязательной проверки в рантайме"
+    ],
+    "correctIndex": 3,
+    "explanation": "Аннотации помогают инструментам и разработчикам."
+  },
+  {
+    "id": "py-t-02",
+    "topics": [
+      "python-typing-async"
+    ],
+    "question": "Когда asyncio полезнее потоков?",
+    "options": [
+      "Для CPU-bound вычислений",
+      "Никогда",
+      "Для большого числа I/O-bound задач",
+      "Всегда"
+    ],
+    "correctIndex": 2,
+    "explanation": "asyncio эффективен при ожидании I/O."
+  },
+  {
+    "id": "py-g-01",
+    "topics": [
+      "python-gil-memory-tooling"
+    ],
+    "question": "Что такое GIL?",
+    "options": [
+      "Сборщик мусора",
+      "Тип исключения",
+      "Глобальная блокировка, из-за которой в CPython только один поток исполняет байткод Python одновременно",
+      "Менеджер пакетов"
+    ],
+    "correctIndex": 2,
+    "explanation": "GIL ограничивает CPU-bound многопоточность в CPython."
+  },
+  {
+    "id": "py-g-02",
+    "topics": [
+      "python-gil-memory-tooling"
+    ],
+    "question": "Как обойти ограничения GIL для CPU-bound задач?",
+    "options": [
+      "Использовать global",
+      "Использовать больше threads",
+      "Использовать sleep",
+      "Использовать multiprocessing/нативные расширения/другие рантаймы"
+    ],
+    "correctIndex": 3,
+    "explanation": "Процессы имеют отдельные интерпретаторы и GIL."
+  },
+  {
+    "id": "rs-b-01",
+    "topics": [
+      "rust-basics"
+    ],
+    "question": "Что такое ownership в Rust?",
+    "options": [
+      "Система GC",
+      "Модель потоков",
+      "Тип трейта",
+      "Модель владения: у значения есть владелец, при выходе владельца из scope значение освобождается"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ownership обеспечивает безопасность памяти без GC."
+  },
+  {
+    "id": "rs-b-02",
+    "topics": [
+      "rust-basics"
+    ],
+    "question": "Чем String отличается от &str?",
+    "options": [
+      "&str всегда в куче",
+      "String неизменяемый",
+      "Разницы нет",
+      "String — владеющая строка в куче, &str — заимствованный срез строки"
+    ],
+    "correctIndex": 3,
+    "explanation": "String владеет данными, &str ссылается."
+  },
+  {
+    "id": "rs-o-01",
+    "topics": [
+      "rust-borrowing-lifetimes"
+    ],
+    "question": "Какое правило mutable borrow?",
+    "options": [
+      "Только в unsafe",
+      "В один момент может быть только одна mutable-ссылка (или много immutable)",
+      "Можно сколько угодно mutable ссылок",
+      "Mutable ссылки запрещены"
+    ],
+    "correctIndex": 1,
+    "explanation": "Это предотвращает data race/aliasing bugs."
+  },
+  {
+    "id": "rs-o-02",
+    "topics": [
+      "rust-borrowing-lifetimes"
+    ],
+    "question": "Зачем нужны lifetimes?",
+    "options": [
+      "Чтобы ускорить код",
+      "Чтобы компилятор проверил, что ссылки не живут дольше данных",
+      "Для логирования",
+      "Чтобы выделять память"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lifetimes — часть проверки заимствований."
+  },
+  {
+    "id": "rs-t-01",
+    "topics": [
+      "rust-types-traits-errors"
+    ],
+    "question": "Чем Option отличается от Result?",
+    "options": [
+      "Result только для потоков",
+      "Разницы нет",
+      "Option хранит ошибку всегда",
+      "Option выражает наличие/отсутствие значения, Result — успех/ошибку"
+    ],
+    "correctIndex": 3,
+    "explanation": "Option<T> vs Result<T,E>."
+  },
+  {
+    "id": "rs-t-02",
+    "topics": [
+      "rust-types-traits-errors"
+    ],
+    "question": "Что делает оператор ? в Rust?",
+    "options": [
+      "Пробрасывает ошибку/None наружу из функции с совместимым возвращаемым типом",
+      "Паникет всегда",
+      "Создаёт поток",
+      "Удаляет значение"
+    ],
+    "correctIndex": 0,
+    "explanation": "? упрощает обработку Result/Option."
+  },
+  {
+    "id": "rs-m-01",
+    "topics": [
+      "rust-memory-concurrency-tooling"
+    ],
+    "question": "Когда нужен Arc<Mutex<T>>?",
+    "options": [
+      "Для одного потока",
+      "Когда нужно разделяемое владение данными между потоками с мутацией",
+      "Для строк",
+      "Вместо Vec"
+    ],
+    "correctIndex": 1,
+    "explanation": "Arc даёт shared ownership, Mutex — синхронизацию."
+  },
+  {
+    "id": "rs-m-02",
+    "topics": [
+      "rust-memory-concurrency-tooling"
+    ],
+    "question": "Что делает cargo clippy?",
+    "options": [
+      "Статический анализ и подсказки по идиоматичному/безопасному коду",
+      "Запускает продакшен",
+      "Собирает Docker",
+      "Форматирует только TOML"
+    ],
+    "correctIndex": 0,
+    "explanation": "clippy — линтер Rust."
+  },
+  {
+    "id": "x86-b-01",
+    "topics": [
+      "x86-registers-syntax"
+    ],
+    "question": "Чем отличается синтаксис Intel от AT&T?",
+    "options": [
+      "AT&T только 16-бит",
+      "Они одинаковые",
+      "Intel только для Windows",
+      "В Intel порядок dst, src; в AT&T src, dst и другие обозначения регистров/констант"
+    ],
+    "correctIndex": 3,
+    "explanation": "Порядок операндов и оформление различаются."
+  },
+  {
+    "id": "x86-b-02",
+    "topics": [
+      "x86-registers-syntax"
+    ],
+    "question": "Что делает инструкция cmp?",
+    "options": [
+      "Сравнивает строки в памяти",
+      "Копирует регистр",
+      "Вызывает функцию",
+      "Вычитает операнды логически и выставляет флаги, не сохраняя результат"
+    ],
+    "correctIndex": 3,
+    "explanation": "cmp влияет на флаги ZF/CF/SF/OF."
+  },
+  {
+    "id": "x86-m-01",
+    "topics": [
+      "x86-memory-stack"
+    ],
+    "question": "Почему стек x86 растёт вниз?",
+    "options": [
+      "Так работает heap",
+      "Потому что память заканчивается",
+      "Это требование ОС",
+      "При push RSP уменьшается, стек расширяется в сторону меньших адресов"
+    ],
+    "correctIndex": 3,
+    "explanation": "push уменьшает указатель стека."
+  },
+  {
+    "id": "x86-c-01",
+    "topics": [
+      "x86-calling-conventions"
+    ],
+    "question": "Где передаются первые аргументы в SysV AMD64?",
+    "options": [
+      "RCX, RDX, R8, R9",
+      "RDI, RSI, RDX, RCX, R8, R9",
+      "Только в стеке",
+      "В RAX"
+    ],
+    "correctIndex": 1,
+    "explanation": "SysV и Win64 используют разные регистры."
+  },
+  {
+    "id": "x86-i-01",
+    "topics": [
+      "x86-instructions-control-flow"
+    ],
+    "question": "Чем jg отличается от ja?",
+    "options": [
+      "jg только для 32 бит",
+      "ja проверяет ноль",
+      "jg для signed-сравнения, ja для unsigned",
+      "Они одинаковые"
+    ],
+    "correctIndex": 2,
+    "explanation": "Выбор зависит от знаковости."
+  },
+  {
+    "id": "x86-d-01",
+    "topics": [
+      "x86-debugging-interview"
+    ],
+    "question": "Что делает ret?",
+    "options": [
+      "Завершает процесс ОС",
+      "Берёт адрес возврата со стека и переходит по нему",
+      "Очищает регистры",
+      "Сохраняет RBP"
+    ],
+    "correctIndex": 1,
+    "explanation": "ret использует значение на вершине стека как return address."
+  },
+  {
+    "id": "aia-b-01",
+    "topics": [
+      "ai-agents-basics"
+    ],
+    "question": "Что такое tool/function calling в агенте?",
+    "options": [
+      "Это обучение модели",
+      "Модель формирует структурированный запрос к инструменту, а код/клиент реально выполняет его",
+      "Это просто логирование",
+      "Модель сама подключается к БД без кода"
+    ],
+    "correctIndex": 1,
+    "explanation": "LLM выбирает инструмент и аргументы; выполнение делает внешний runtime."
+  },
+  {
+    "id": "aia-b-02",
+    "topics": [
+      "ai-agents-basics"
+    ],
+    "question": "Зачем нужен system prompt?",
+    "options": [
+      "Сжимает базу данных",
+      "Увеличивает VRAM",
+      "Задаёт роль, ограничения и правила поведения агента",
+      "Заменяет тесты"
+    ],
+    "correctIndex": 2,
+    "explanation": "System prompt задаёт рамки и приоритет инструкций."
+  },
+  {
+    "id": "aia-p-01",
+    "topics": [
+      "ai-agents-patterns"
+    ],
+    "question": "В чём идея ReAct?",
+    "options": [
+      "Запускать только одного агента без инструментов",
+      "Всегда отвечать без шагов",
+      "Чередовать рассуждение и действия (tool calls), используя наблюдения",
+      "Сначала обучить модель"
+    ],
+    "correctIndex": 2,
+    "explanation": "ReAct сочетает reasoning и acting."
+  },
+  {
+    "id": "aia-p-02",
+    "topics": [
+      "ai-agents-patterns"
+    ],
+    "question": "Когда multi-agent лучше одного агента?",
+    "options": [
+      "Всегда",
+      "Когда нужна минимальная стоимость",
+      "Когда задачи реально независимы/специализированы и есть польза от разделения ролей",
+      "Когда нет инструментов"
+    ],
+    "correctIndex": 2,
+    "explanation": "Multi-agent добавляет координацию и стоимость, поэтому нужен смысл."
+  },
+  {
+    "id": "aia-r-01",
+    "topics": [
+      "ai-agents-rag-tools"
+    ],
+    "question": "Что такое RAG?",
+    "options": [
+      "Только генерация без данных",
+      "Сжатие логов",
+      "Переобучение модели на каждый запрос",
+      "Поиск релевантного контекста и передача его модели для ответа"
+    ],
+    "correctIndex": 3,
+    "explanation": "Retrieval-Augmented Generation дополняет ответ внешними данными."
+  },
+  {
+    "id": "aia-r-02",
+    "topics": [
+      "ai-agents-rag-tools"
+    ],
+    "question": "Зачем нужен rerank в RAG?",
+    "options": [
+      "Чтобы повысить качество top-k результатов после первичного поиска",
+      "Чтобы удалить базу данных",
+      "Чтобы заменить embeddings",
+      "Чтобы увеличить latency без пользы"
+    ],
+    "correctIndex": 0,
+    "explanation": "Reranker точнее сортирует кандидатов."
+  },
+  {
+    "id": "aia-s-01",
+    "topics": [
+      "ai-agents-production-safety"
+    ],
+    "question": "Что такое prompt injection?",
+    "options": [
+      "Сжатие контекста",
+      "Тип индекса БД",
+      "Оптимизация промпта",
+      "Попытка внедрить в данные инструкции, которые модель воспримет как команды"
+    ],
+    "correctIndex": 3,
+    "explanation": "Нельзя доверять данным из внешних источников как инструкциям."
+  },
+  {
+    "id": "aia-s-02",
+    "topics": [
+      "ai-agents-production-safety"
+    ],
+    "question": "Зачем human-in-the-loop?",
+    "options": [
+      "Для обучения токенизатора",
+      "Для подтверждения рискованных действий агентом",
+      "Чтобы убрать логи",
+      "Чтобы ускорить модель"
+    ],
+    "correctIndex": 1,
+    "explanation": "Человек подтверждает опасные/дорогие операции."
+  },
+  {
+    "id": "aia-i-01",
+    "topics": [
+      "ai-agents-interview"
+    ],
+    "question": "Чем агент отличается от обычного чат-бота?",
+    "options": [
+      "Агент может планировать, использовать инструменты и выполнять действия в цикле",
+      "Чат-бот всегда точнее",
+      "Агент не использует LLM",
+      "Разницы нет"
+    ],
+    "correctIndex": 0,
+    "explanation": "Агент действует через инструменты и состояние."
+  },
+  {
+    "id": "pt-t-01",
+    "topics": [
+      "pytorch-tensors-autograd"
+    ],
+    "question": "Что такое autograd в PyTorch?",
+    "options": [
+      "Сервер инференса",
+      "Система логирования",
+      "Загрузчик данных",
+      "Механизм автоматического вычисления градиентов по графу операций"
+    ],
+    "correctIndex": 3,
+    "explanation": "Autograd строит граф и считает градиенты при backward()."
+  },
+  {
+    "id": "pt-t-02",
+    "topics": [
+      "pytorch-tensors-autograd"
+    ],
+    "question": "Когда используют torch.no_grad()?",
+    "options": [
+      "При валидации/инференсе, чтобы не строить граф градиентов",
+      "Для увеличения памяти",
+      "Для сохранения модели",
+      "При обучении всегда"
+    ],
+    "correctIndex": 0,
+    "explanation": "no_grad снижает память и ускоряет вычисления без обучения."
+  },
+  {
+    "id": "pt-tr-01",
+    "topics": [
+      "pytorch-training"
+    ],
+    "question": "Зачем model.train() и model.eval()?",
+    "options": [
+      "Запускают GPU",
+      "Компилируют модель",
+      "Сохраняют веса",
+      "Переключают режимы слоёв вроде Dropout/BatchNorm"
+    ],
+    "correctIndex": 3,
+    "explanation": "Поведение некоторых слоёв отличается в train/eval."
+  },
+  {
+    "id": "pt-tr-02",
+    "topics": [
+      "pytorch-training"
+    ],
+    "question": "Что делает optimizer.step()?",
+    "options": [
+      "Обновляет параметры модели по градиентам",
+      "Загружает датасет",
+      "Очищает память GPU",
+      "Считает loss"
+    ],
+    "correctIndex": 0,
+    "explanation": "step применяет обновление; перед backward обычно нужен zero_grad()."
+  },
+  {
+    "id": "lx-f-01",
+    "topics": [
+      "linux-filesystem-permissions"
+    ],
+    "question": "Что означает бит execute на директории?",
+    "options": [
+      "Ничего",
+      "Право входить в директорию и обращаться к элементам по имени (при наличии прав)",
+      "Право менять владельца",
+      "Право запускать директорию как программу"
+    ],
+    "correctIndex": 1,
+    "explanation": "Для каталога x означает доступ к traversal."
+  },
+  {
+    "id": "lx-p-01",
+    "topics": [
+      "linux-processes-systemd"
+    ],
+    "question": "Разница kill и kill -9?",
+    "options": [
+      "kill всегда убивает ядро",
+      "kill -9 мягче",
+      "kill по умолчанию SIGTERM (можно обработать), kill -9 SIGKILL (нельзя перехватить)",
+      "Разницы нет"
+    ],
+    "correctIndex": 2,
+    "explanation": "SIGTERM даёт шанс завершиться корректно."
+  },
+  {
+    "id": "lx-n-01",
+    "topics": [
+      "linux-networking-troubleshooting"
+    ],
+    "question": "Какая команда показывает слушающие порты и процесс?",
+    "options": [
+      "lsblk",
+      "chmod",
+      "journalctl",
+      "ss -lntup"
+    ],
+    "correctIndex": 3,
+    "explanation": "ss показывает сокеты; -p добавляет процесс."
+  },
+  {
+    "id": "lx-i-01",
+    "topics": [
+      "linux-interview"
+    ],
+    "question": "Что делать сначала при high load?",
+    "options": [
+      "Отключить SSH",
+      "Сразу перезагрузить сервер",
+      "Удалить логи",
+      "Посмотреть top/uptime/iostat/vmstat и понять узкое место (CPU/IO/RAM)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Сначала диагностика причины."
+  },
+  {
+    "id": "dk-d-01",
+    "topics": [
+      "docker-dockerfile-images"
+    ],
+    "question": "Почему важен порядок инструкций в Dockerfile?",
+    "options": [
+      "Docker выполняет снизу вверх",
+      "Порядок не влияет",
+      "От него зависит кэш слоёв и скорость пересборки",
+      "Это влияет только на сеть"
+    ],
+    "correctIndex": 2,
+    "explanation": "Стабильные шаги ставят раньше, часто меняющиеся позже."
+  },
+  {
+    "id": "dk-n-01",
+    "topics": [
+      "docker-networking-volumes-compose"
+    ],
+    "question": "Чем volume отличается от bind mount?",
+    "options": [
+      "Bind mount нельзя использовать в dev",
+      "Volume управляется Docker, bind mount монтирует конкретный путь хоста",
+      "Разницы нет",
+      "Volume работает только в Windows"
+    ],
+    "correctIndex": 1,
+    "explanation": "Volume удобен для данных контейнеров; bind mount для локальной разработки."
+  },
+  {
+    "id": "dk-s-01",
+    "topics": [
+      "docker-security-troubleshooting"
+    ],
+    "question": "Почему плохо запускать контейнер от root?",
+    "options": [
+      "Повышает риск при компрометации приложения",
+      "Ломает кэш",
+      "Контейнер не стартует",
+      "Нельзя открыть порт"
+    ],
+    "correctIndex": 0,
+    "explanation": "Используй non-root пользователя и минимальные привилегии."
+  },
+  {
+    "id": "dk-i-01",
+    "topics": [
+      "docker-interview"
+    ],
+    "question": "Почему контейнер может завершиться сразу после старта?",
+    "options": [
+      "Главный процесс завершился (PID 1 exited)",
+      "Dockerfile слишком длинный",
+      "Compose всегда мешает",
+      "Не хватает образов"
+    ],
+    "correctIndex": 0,
+    "explanation": "Контейнер жив, пока жив его основной процесс."
+  },
+  {
+    "id": "k8-a-01",
+    "topics": [
+      "k8s-architecture-objects"
+    ],
+    "question": "За что отвечает kubelet?",
+    "options": [
+      "Балансирует трафик в интернете",
+      "Хранит etcd",
+      "Агент на ноде: запускает Pod через runtime и сообщает статус",
+      "Собирает images"
+    ],
+    "correctIndex": 2,
+    "explanation": "kubelet работает на каждой worker-ноде."
+  },
+  {
+    "id": "k8-n-01",
+    "topics": [
+      "k8s-networking-storage"
+    ],
+    "question": "Чем ClusterIP отличается от NodePort?",
+    "options": [
+      "ClusterIP доступен внутри кластера, NodePort открывает порт на нодах",
+      "Разницы нет",
+      "ClusterIP доступен из интернета по умолчанию",
+      "NodePort только для БД"
+    ],
+    "correctIndex": 0,
+    "explanation": "NodePort строится поверх ClusterIP."
+  },
+  {
+    "id": "k8-d-01",
+    "topics": [
+      "k8s-deploy-debug"
+    ],
+    "question": "Что показывает kubectl describe pod?",
+    "options": [
+      "Только логи приложения",
+      "Только YAML из git",
+      "Список нод",
+      "События и подробности состояния Pod, часто причину ошибок"
+    ],
+    "correctIndex": 3,
+    "explanation": "describe полезен для Pending/ImagePullBackOff/проб."
+  },
+  {
+    "id": "k8-i-01",
+    "topics": [
+      "k8s-interview"
+    ],
+    "question": "Зачем readinessProbe?",
+    "options": [
+      "Перезапускает контейнер всегда",
+      "Настраивает DNS",
+      "Собирает метрики",
+      "Определяет, готов ли Pod принимать трафик"
+    ],
+    "correctIndex": 3,
+    "explanation": "Если readiness не проходит, Pod убирают из endpoints Service."
+  },
+  {
+    "id": "cicd-p-01",
+    "topics": [
+      "cicd-pipelines"
+    ],
+    "question": "Что такое pipeline as code?",
+    "options": [
+      "Ручная настройка в UI",
+      "Тип теста",
+      "Скрипт на проде",
+      "Описание CI/CD пайплайна в файле в репозитории (Jenkinsfile/.gitlab-ci.yml)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pipeline хранится версионируется вместе с кодом."
+  },
+  {
+    "id": "cicd-s-01",
+    "topics": [
+      "cicd-strategies-interview"
+    ],
+    "question": "Чем blue-green отличается от canary?",
+    "options": [
+      "Blue-green всегда без второй среды",
+      "Blue-green переключает весь трафик между средами, canary — постепенно небольшой доле",
+      "Canary без мониторинга",
+      "Разницы нет"
+    ],
+    "correctIndex": 1,
+    "explanation": "Canary снижает риск постепенным rollout."
+  },
+  {
+    "id": "tf-c-01",
+    "topics": [
+      "terraform-core"
+    ],
+    "question": "Что делает terraform plan?",
+    "options": [
+      "Шифрует секреты",
+      "Показывает план изменений между конфигурацией, state и реальной инфраструктурой",
+      "Удаляет state",
+      "Создаёт ресурсы сразу"
+    ],
+    "correctIndex": 1,
+    "explanation": "plan позволяет проверить изменения до apply."
+  },
+  {
+    "id": "tf-s-01",
+    "topics": [
+      "terraform-state-modules-interview"
+    ],
+    "question": "Почему важно хранить Terraform state безопасно?",
+    "options": [
+      "State можно публиковать",
+      "В state есть mapping ресурсов и могут быть чувствительные данные; его потеря/конфликт опасны",
+      "State заменяет код",
+      "State не нужен"
+    ],
+    "correctIndex": 1,
+    "explanation": "Используют remote backend, lock и контроль доступа."
+  },
+  {
+    "id": "mon-p-01",
+    "topics": [
+      "monitoring-prometheus"
+    ],
+    "question": "Как Prometheus собирает метрики по умолчанию?",
+    "options": [
+      "Через SSH",
+      "Только push от агентов",
+      "Через SQL",
+      "Pull-моделью: сам опрашивает targets по HTTP"
+    ],
+    "correctIndex": 3,
+    "explanation": "Prometheus scrape-ит /metrics endpoints."
+  },
+  {
+    "id": "mon-p-02",
+    "topics": [
+      "monitoring-prometheus"
+    ],
+    "question": "Чем counter отличается от gauge?",
+    "options": [
+      "Counter для строк",
+      "Разницы нет",
+      "Counter только растёт (кроме reset), gauge может расти и падать",
+      "Gauge только растёт"
+    ],
+    "correctIndex": 2,
+    "explanation": "Counter для накопленных событий, gauge для текущего значения."
+  },
+  {
+    "id": "mon-a-01",
+    "topics": [
+      "monitoring-promql-alerting"
+    ],
+    "question": "Зачем rate() для counter-метрик?",
+    "options": [
+      "Считает скорость роста в секунду, учитывая resets",
+      "Сортирует метрики",
+      "Создаёт dashboard",
+      "Удаляет labels"
+    ],
+    "correctIndex": 0,
+    "explanation": "Для counter обычно используют rate()/increase()."
+  },
+  {
+    "id": "mon-a-02",
+    "topics": [
+      "monitoring-promql-alerting"
+    ],
+    "question": "Что делает Alertmanager?",
+    "options": [
+      "Заменяет Prometheus",
+      "Маршрутизирует, группирует, дедуплицирует и отправляет алерты, поддерживает silences/inhibit",
+      "Хранит логи",
+      "Собирает метрики"
+    ],
+    "correctIndex": 1,
+    "explanation": "Alertmanager обрабатывает алерты от Prometheus."
+  },
+  {
+    "id": "mon-g-01",
+    "topics": [
+      "monitoring-grafana-slo"
+    ],
+    "question": "Что такое SLO?",
+    "options": [
+      "Метрика CPU",
+      "Целевая величина надёжности сервиса (objective) над периодом",
+      "Контракт с клиентом",
+      "Тип дашборда"
+    ],
+    "correctIndex": 1,
+    "explanation": "SLI — измерение, SLO — цель, SLA — договор."
+  },
+  {
+    "id": "mon-g-02",
+    "topics": [
+      "monitoring-grafana-slo"
+    ],
+    "question": "Что такое error budget?",
+    "options": [
+      "Размер лога",
+      "Число алертов",
+      "Допустимый объём ошибок/недоступности в пределах SLO",
+      "Бюджет на сервера"
+    ],
+    "correctIndex": 2,
+    "explanation": "Error budget = 1 - SLO."
+  },
+  {
+    "id": "ngx-b-01",
+    "topics": [
+      "nginx-basics-config"
+    ],
+    "question": "Где в Nginx обычно настраивают обработку URL/пути?",
+    "options": [
+      "В systemd unit",
+      "В блоке location внутри server",
+      "В iptables",
+      "В /etc/hosts"
+    ],
+    "correctIndex": 1,
+    "explanation": "location определяет правила для URI."
+  },
+  {
+    "id": "ngx-b-02",
+    "topics": [
+      "nginx-basics-config"
+    ],
+    "question": "Чем root отличается от alias?",
+    "options": [
+      "root добавляет URI к пути, alias заменяет matched часть пути",
+      "Разницы нет",
+      "root только для TLS",
+      "alias только для PHP"
+    ],
+    "correctIndex": 0,
+    "explanation": "Неправильный root/alias часто даёт 404."
+  },
+  {
+    "id": "ngx-p-01",
+    "topics": [
+      "nginx-proxy-tls-balancing"
+    ],
+    "question": "Зачем заголовок X-Forwarded-For?",
+    "options": [
+      "Включить gzip",
+      "Открыть порт",
+      "Проверить DNS",
+      "Передать исходный IP клиента за reverse proxy"
+    ],
+    "correctIndex": 3,
+    "explanation": "Backend видит IP прокси, если не передать оригинальный."
+  },
+  {
+    "id": "ngx-p-02",
+    "topics": [
+      "nginx-proxy-tls-balancing"
+    ],
+    "question": "Что нужно для WebSocket через Nginx proxy?",
+    "options": [
+      "Корректно проксировать Upgrade/Connection заголовки и HTTP/1.1",
+      "Отключить TCP",
+      "Ничего",
+      "Использовать только FTP"
+    ],
+    "correctIndex": 0,
+    "explanation": "WebSocket требует upgrade handshake."
+  },
+  {
+    "id": "ngx-h-01",
+    "topics": [
+      "apache-cache-hardening"
+    ],
+    "question": "Зачем отключать версию сервера в ответах?",
+    "options": [
+      "Включить TLS",
+      "Ускорить CPU",
+      "Уменьшить раскрытие информации атакующему",
+      "Настроить DNS"
+    ],
+    "correctIndex": 2,
+    "explanation": "ServerTokens/ServerSignature лучше ограничивать."
+  },
+  {
+    "id": "ngx-h-02",
+    "topics": [
+      "apache-cache-hardening"
+    ],
+    "question": "Что делает rate limiting?",
+    "options": [
+      "Сжимает диск",
+      "Делает бэкап",
+      "Шифрует трафик",
+      "Ограничивает число запросов/соединений для защиты от перегрузки/абьюза"
+    ],
+    "correctIndex": 3,
+    "explanation": "Например limit_req в Nginx."
+  },
+  {
+    "id": "kf-a-01",
+    "topics": [
+      "kafka-architecture"
+    ],
+    "question": "Что такое partition в Kafka?",
+    "options": [
+      "Сервер Zabbix",
+      "Упорядоченный append-only лог внутри topic, единица параллелизма",
+      "Тип consumer group",
+      "Файл конфига"
+    ],
+    "correctIndex": 1,
+    "explanation": "Порядок гарантируется внутри partition."
+  },
+  {
+    "id": "kf-a-02",
+    "topics": [
+      "kafka-architecture"
+    ],
+    "question": "Что такое ISR?",
+    "options": [
+      "Тип сжатия",
+      "Схема Avro",
+      "Список consumers",
+      "Набор реплик, синхронизированных с leader"
+    ],
+    "correctIndex": 3,
+    "explanation": "In-Sync Replicas важны для acks и durability."
+  },
+  {
+    "id": "kf-p-01",
+    "topics": [
+      "kafka-producers-consumers"
+    ],
+    "question": "Что даёт acks=all?",
+    "options": [
+      "Самая быстрая, но небезопасная отправка",
+      "Отключает репликацию",
+      "Только для consumer",
+      "Producer ждёт подтверждения от всех in-sync replicas (при правильной настройке)"
+    ],
+    "correctIndex": 3,
+    "explanation": "acks=all повышает durability."
+  },
+  {
+    "id": "kf-p-02",
+    "topics": [
+      "kafka-producers-consumers"
+    ],
+    "question": "Зачем consumer group?",
+    "options": [
+      "Сжимать сообщения",
+      "Управлять брокером",
+      "Распределять чтение partition между потребителями и масштабироваться",
+      "Хранить данные на диске"
+    ],
+    "correctIndex": 2,
+    "explanation": "Одна partition в группе читается одним consumer."
+  },
+  {
+    "id": "kf-o-01",
+    "topics": [
+      "kafka-ops-troubleshooting"
+    ],
+    "question": "Что такое consumer lag?",
+    "options": [
+      "Число брокеров",
+      "Отставание consumer от конца partition",
+      "Задержка сети DNS",
+      "Размер диска"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lag показывает, успевает ли consumer обрабатывать поток."
+  },
+  {
+    "id": "kf-o-02",
+    "topics": [
+      "kafka-ops-troubleshooting"
+    ],
+    "question": "Чем log compaction отличается от retention по времени?",
+    "options": [
+      "Compaction удаляет всё",
+      "Retention только для keys",
+      "Разницы нет",
+      "Compaction хранит последнее значение по ключу, retention удаляет старые сегменты по политике"
+    ],
+    "correctIndex": 3,
+    "explanation": "Compaction полезна для changelog/state."
+  },
+  {
+    "id": "zx-a-01",
+    "topics": [
+      "zabbix-architecture"
+    ],
+    "question": "Чем active check отличается от passive в Zabbix?",
+    "options": [
+      "Active: агент сам подключается к серверу/прокси и запрашивает/отправляет данные; passive: сервер опрашивает агента",
+      "Active только для SNMP",
+      "Passive быстрее всегда",
+      "Разницы нет"
+    ],
+    "correctIndex": 0,
+    "explanation": "Active полезен за NAT/firewall."
+  },
+  {
+    "id": "zx-i-01",
+    "topics": [
+      "zabbix-items-triggers"
+    ],
+    "question": "Что такое trigger в Zabbix?",
+    "options": [
+      "Логическое выражение над item-данными, определяющее проблему",
+      "График",
+      "Пользователь",
+      "Метрика"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trigger меняет состояние problem/ok."
+  },
+  {
+    "id": "zx-d-01",
+    "topics": [
+      "zabbix-discovery-ops"
+    ],
+    "question": "Что такое LLD?",
+    "options": [
+      "Тип алерта",
+      "Бэкап БД",
+      "Low-Level Discovery: автоматическое создание items/triggers/graphs для найденных сущностей",
+      "Ручное добавление хоста"
+    ],
+    "correctIndex": 2,
+    "explanation": "LLD удобен для FS, интерфейсов, контейнеров и т.п."
+  },
+  {
+    "id": "zx-iq-01",
+    "topics": [
+      "zabbix-interview"
+    ],
+    "question": "Что проверить, если host unavailable в Zabbix?",
+    "options": [
+      "Версию браузера",
+      "Доступность порта/агента, DNS/IP, firewall, настройки Server/ServerActive, логи агента",
+      "Тему оформления",
+      "Только цвет графика"
+    ],
+    "correctIndex": 1,
+    "explanation": "Начинай с сетевой доступности и конфига агента."
+  },
+  {
+    "id": "an-b-01",
+    "topics": [
+      "ansible-basics-inventory"
+    ],
+    "question": "Почему Ansible называют agentless?",
+    "options": [
+      "Он работает без сети",
+      "Он не выполняет команды",
+      "Он требует Kubernetes",
+      "На управляемых узлах обычно не нужен агент, используется SSH/WinRM"
+    ],
+    "correctIndex": 3,
+    "explanation": "Достаточно доступа и Python/совместимого окружения (в типичном Linux кейсе)."
+  },
+  {
+    "id": "an-p-01",
+    "topics": [
+      "ansible-playbooks-roles"
+    ],
+    "question": "Что такое idempotency в Ansible?",
+    "options": [
+      "Только для shell",
+      "Плейбук нельзя перезапускать",
+      "Задача выполняется один раз навсегда",
+      "Повторный запуск приводит систему к нужному состоянию без лишних изменений"
+    ],
+    "correctIndex": 3,
+    "explanation": "Идемпотентность — ключевое свойство конфигурационного управления."
+  },
+  {
+    "id": "an-v-01",
+    "topics": [
+      "ansible-vault-debug"
+    ],
+    "question": "Зачем ansible-vault?",
+    "options": [
+      "Шифровать секреты (пароли/ключи) в репозитории",
+      "Ускорять playbook",
+      "Заменять git",
+      "Мониторить хосты"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vault защищает чувствительные данные."
+  },
+  {
+    "id": "an-iq-01",
+    "topics": [
+      "ansible-interview"
+    ],
+    "question": "Разница --check и --diff?",
+    "options": [
+      "--check применяет всегда",
+      "--diff удаляет файлы",
+      "--check симулирует изменения, --diff показывает ожидаемые различия",
+      "Разницы нет"
+    ],
+    "correctIndex": 2,
+    "explanation": "Их часто используют вместе для безопасной проверки."
+  },
+  {
+    "id": "wad-b-01",
+    "topics": [
+      "windows-ad-basics"
+    ],
+    "question": "Какую роль играет DNS в Active Directory?",
+    "options": [
+      "DNS заменяет GPO",
+      "DNS хранит только сайты",
+      "DC публикует SRV-записи, по которым клиенты находят службы домена/KDC/LDAP",
+      "DNS не нужен"
+    ],
+    "correctIndex": 2,
+    "explanation": "Без корректного DNS AD работает плохо."
+  },
+  {
+    "id": "wad-g-01",
+    "topics": [
+      "windows-ad-gpo-auth"
+    ],
+    "question": "Что такое GPO?",
+    "options": [
+      "Group Policy Object — набор политик, применяемых к пользователям/компьютерам",
+      "Группа безопасности",
+      "Тип DNS-записи",
+      "Роль FSMO"
+    ],
+    "correctIndex": 0,
+    "explanation": "GPO применяются по LSDOU с учётом фильтров/наследования."
+  },
+  {
+    "id": "wad-f-01",
+    "topics": [
+      "windows-ad-fsmo-replication"
+    ],
+    "question": "Что такое FSMO роли?",
+    "options": [
+      "Роли пользователей",
+      "Типы GPO",
+      "Специализированные роли AD, которые выполняются определёнными DC (лес/домен)",
+      "Сетевые VLAN"
+    ],
+    "correctIndex": 2,
+    "explanation": "Часть ролей уникальна на лес, часть на домен."
+  },
+  {
+    "id": "wad-iq-01",
+    "topics": [
+      "windows-ad-interview"
+    ],
+    "question": "Чем transfer отличается от seize FSMO?",
+    "options": [
+      "Transfer только после удаления домена",
+      "Seize безопаснее всегда",
+      "Разницы нет",
+      "Transfer — штатная передача при доступном DC; seize — аварийный захват при потере роли"
+    ],
+    "correctIndex": 3,
+    "explanation": "Seize используют осторожно при отказе владельца роли."
+  },
+  {
+    "id": "virt-b-01",
+    "topics": [
+      "virtualization-basics"
+    ],
+    "question": "Чем VM отличается от контейнера?",
+    "options": [
+      "Контейнер — это VM",
+      "Разницы нет",
+      "VM легче всегда",
+      "VM виртуализирует железо и запускает отдельную ОС/ядро; контейнер изолирует процессы в рамках ОС"
+    ],
+    "correctIndex": 3,
+    "explanation": "Контейнеры обычно легче, VM сильнее изолированы."
+  },
+  {
+    "id": "virt-n-01",
+    "topics": [
+      "virtualization-network-storage"
+    ],
+    "question": "Что такое snapshot VM?",
+    "options": [
+      "Полноценный бэкап навсегда",
+      "Снимок состояния диска/VM в момент времени (зависит от платформы)",
+      "Замена репликации",
+      "Тип VLAN"
+    ],
+    "correctIndex": 1,
+    "explanation": "Snapshot удобен для краткосрочного отката, не как единственный backup."
+  },
+  {
+    "id": "virt-h-01",
+    "topics": [
+      "virtualization-ha-platforms"
+    ],
+    "question": "Что такое live migration?",
+    "options": [
+      "Копирование бэкапа на ленту",
+      "Удаление VM",
+      "Перезагрузка VM",
+      "Перенос работающей VM на другой хост с минимальным простоем"
+    ],
+    "correctIndex": 3,
+    "explanation": "Требует совместимой инфраструктуры/хранилища/сети."
+  },
+  {
+    "id": "virt-iq-01",
+    "topics": [
+      "virtualization-interview"
+    ],
+    "question": "Что такое overcommit?",
+    "options": [
+      "Тип RAID",
+      "Выделение ресурсов VM суммарно больше физически доступных (риск contention)",
+      "Резервирование CPU",
+      "Отключение памяти"
+    ],
+    "correctIndex": 1,
+    "explanation": "Overcommit допустим осторожно при контроле нагрузки."
+  },
+  {
+    "id": "pg-s-01",
+    "topics": [
+      "postgresql-sql-modeling"
+    ],
+    "question": "Зачем нужна нормализация?",
+    "options": [
+      "Заменить SQL",
+      "Убрать индексы",
+      "Уменьшить дублирование и аномалии обновления данных",
+      "Ускорить все запросы всегда"
+    ],
+    "correctIndex": 2,
+    "explanation": "Нормализация улучшает целостность; иногда делают денормализацию ради чтения."
+  },
+  {
+    "id": "pg-i-01",
+    "topics": [
+      "postgresql-indexes-performance"
+    ],
+    "question": "Что показывает EXPLAIN ANALYZE?",
+    "options": [
+      "План выполнения и фактические времена/строки выполнения запроса",
+      "Только схему таблицы",
+      "Список пользователей",
+      "Размер диска"
+    ],
+    "correctIndex": 0,
+    "explanation": "ANALYZE реально выполняет запрос (осторожно с write-запросами)."
+  },
+  {
+    "id": "pg-t-01",
+    "topics": [
+      "postgresql-transactions-mvcc"
+    ],
+    "question": "Что такое MVCC?",
+    "options": [
+      "Только репликация",
+      "Механизм многоверсионности: чтения видят согласованный снимок без блокировки записи чтениями",
+      "Сжатие таблиц",
+      "Тип индекса"
+    ],
+    "correctIndex": 1,
+    "explanation": "MVCC в PostgreSQL приводит к необходимости VACUUM."
+  },
+  {
+    "id": "pg-a-01",
+    "topics": [
+      "postgresql-admin-replication"
+    ],
+    "question": "Для чего нужен pg_hba.conf?",
+    "options": [
+      "Хранит данные таблиц",
+      "Заменяет WAL",
+      "Настраивает SQL запросы",
+      "Управляет правилами аутентификации подключений к PostgreSQL"
+    ],
+    "correctIndex": 3,
+    "explanation": "В pg_hba.conf задают host/db/user/method."
+  },
+  {
+    "id": "pg-iq-01",
+    "topics": [
+      "postgresql-interview"
+    ],
+    "question": "Чем streaming replication отличается от logical?",
+    "options": [
+      "Logical быстрее всегда",
+      "Streaming только для MySQL",
+      "Streaming реплицирует физически на уровне WAL/кластера, logical — логические изменения выбранных объектов",
+      "Разницы нет"
+    ],
+    "correctIndex": 2,
+    "explanation": "Logical гибче, но сложнее и не копирует всё автоматически."
+  },
+  {
+    "id": "aws-i-01",
+    "topics": [
+      "aws-iam-basics"
+    ],
+    "question": "Что такое IAM role?",
+    "options": [
+      "Пароль root",
+      "Сеть VPC",
+      "Сущность с политиками, которую можно временно assumir сервису/пользователю",
+      "Тип S3 bucket"
+    ],
+    "correctIndex": 2,
+    "explanation": "Roles дают временные credentials через STS."
+  },
+  {
+    "id": "aws-n-01",
+    "topics": [
+      "aws-network-compute-storage"
+    ],
+    "question": "Чем Security Group отличается от NACL?",
+    "options": [
+      "SG работает только для S3",
+      "NACL stateful",
+      "SG stateful на уровне ENI/инстанса, NACL stateless на уровне subnet",
+      "Разницы нет"
+    ],
+    "correctIndex": 2,
+    "explanation": "SG проще для большинства случаев."
+  },
+  {
+    "id": "aws-s-01",
+    "topics": [
+      "aws-services-operations"
+    ],
+    "question": "Когда выбирать RDS вместо EC2 с БД?",
+    "options": [
+      "Всегда EC2 лучше",
+      "Когда нужна управляемая БД (патчи, бэкапы, HA опции) и меньше админки",
+      "RDS только для NoSQL",
+      "Разницы нет"
+    ],
+    "correctIndex": 1,
+    "explanation": "RDS снижает операционную нагрузку."
+  },
+  {
+    "id": "aws-iq-01",
+    "topics": [
+      "aws-interview"
+    ],
+    "question": "Что такое Shared Responsibility Model?",
+    "options": [
+      "Только про биллинг",
+      "AWS отвечает за всё",
+      "AWS отвечает за безопасность облака, клиент — за безопасность в облаке (данные, IAM, конфиги и т.д.)",
+      "Клиент отвечает за всё"
+    ],
+    "correctIndex": 2,
+    "explanation": "Граница ответственности зависит от сервиса."
+  },
+  {
+    "id": "ssl-c-01",
+    "topics": [
+      "openssl-crypto-certs"
+    ],
+    "question": "Что такое CSR?",
+    "options": [
+      "Закрытый ключ",
+      "Запрос на сертификат с публичным ключом и данными владельца",
+      "Готовый сертификат CA",
+      "TLS сессия"
+    ],
+    "correctIndex": 1,
+    "explanation": "CSR подписывает CA, выдавая сертификат."
+  },
+  {
+    "id": "ssl-p-01",
+    "topics": [
+      "openssl-practice-tls"
+    ],
+    "question": "Как проверить удалённый TLS-сертификат через openssl?",
+    "options": [
+      "openssl md5 file",
+      "openssl genpkey",
+      "openssl s_client -connect host:443 -servername host",
+      "openssl tar"
+    ],
+    "correctIndex": 2,
+    "explanation": "s_client показывает цепочку, параметры TLS и сертификат."
+  },
+  {
+    "id": "ssl-iq-01",
+    "topics": [
+      "openssl-interview"
+    ],
+    "question": "Почему важен SAN в сертификате?",
+    "options": [
+      "Современные клиенты проверяют имя хоста по SAN",
+      "SAN нужен только для email",
+      "SAN ускоряет TLS",
+      "SAN заменяет private key"
+    ],
+    "correctIndex": 0,
+    "explanation": "CN alone недостаточен для современных проверок."
+  },
+  {
+    "id": "ssh-k-01",
+    "topics": [
+      "openssh-keys-auth"
+    ],
+    "question": "Какой тип ключа обычно рекомендуют сегодня?",
+    "options": [
+      "ed25519 (если совместимо)",
+      "telnet password",
+      "DSA",
+      "md5"
+    ],
+    "correctIndex": 0,
+    "explanation": "ed25519 компактный и безопасный для большинства случаев."
+  },
+  {
+    "id": "ssh-t-01",
+    "topics": [
+      "openssh-tunnels-hardening"
+    ],
+    "question": "Что делает ProxyJump?",
+    "options": [
+      "Упрощает подключение через bastion/jump host",
+      "Открывает веб-сервер",
+      "Шифрует диск",
+      "Делает backup"
+    ],
+    "correctIndex": 0,
+    "explanation": "ProxyJump заменяет сложные цепочки через nc."
+  },
+  {
+    "id": "ssh-iq-01",
+    "topics": [
+      "openssh-interview"
+    ],
+    "question": "Почему PasswordAuthentication лучше отключать на сервере?",
+    "options": [
+      "Чтобы работал root",
+      "Это ломает шифрование",
+      "Снижает риск brute-force/credential stuffing; ключи безопаснее",
+      "Чтобы SSH работал быстрее"
+    ],
+    "correctIndex": 2,
+    "explanation": "Оставляют ключи и ограничивают доступ."
+  },
+  {
+    "id": "cos-s-01",
+    "topics": [
+      "cos-signals-sampling"
+    ],
+    "question": "Что утверждает теорема Котельникова (Найквиста)?",
+    "options": [
+      "Дискретизация не влияет на спектр",
+      "Нужно всегда 44.1 кГц",
+      "Для восстановления сигнала частота дискретизации должна быть больше удвоенной максимальной частоты сигнала",
+      "Частота должна быть меньше частоты сигнала"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fs > 2*Fmax позволяет избежать наложения спектров."
+  },
+  {
+    "id": "cos-s-02",
+    "topics": [
+      "cos-signals-sampling"
+    ],
+    "question": "Что такое алиасинг?",
+    "options": [
+      "Наложение спектров при недостаточной частоте дискретизации",
+      "Ошибка компиляции",
+      "Тип фильтра",
+      "Усиление сигнала"
+    ],
+    "correctIndex": 0,
+    "explanation": "Высокие частоты маскируются под низкие при Fs слишком малой."
+  },
+  {
+    "id": "cos-d-01",
+    "topics": [
+      "cos-dft-fft"
+    ],
+    "question": "Зачем используют окна перед FFT?",
+    "options": [
+      "Чтобы уменьшить утечку спектра из-за конечного окна наблюдения",
+      "Чтобы увеличить шум",
+      "Чтобы изменить Fs",
+      "Чтобы удалить DC всегда"
+    ],
+    "correctIndex": 0,
+    "explanation": "Окна сглаживают края, уменьшая leakage."
+  },
+  {
+    "id": "cos-d-02",
+    "topics": [
+      "cos-dft-fft"
+    ],
+    "question": "Что показывает разрешение по частоте Δf = Fs/N?",
+    "options": [
+      "Размер файла",
+      "Фазу сигнала",
+      "Шаг между соседними бинaми спектра",
+      "Амплитуду шума"
+    ],
+    "correctIndex": 2,
+    "explanation": "Большее N или меньше Fs дают более мелкий шаг по частоте."
+  },
+  {
+    "id": "cos-f-01",
+    "topics": [
+      "cos-filters-convolution"
+    ],
+    "question": "Чем FIR отличается от IIR фильтра?",
+    "options": [
+      "Разницы нет",
+      "FIR всегда медленнее IIR в любом случае",
+      "IIR всегда линейно-фазовый",
+      "FIR имеет конечную импульсную характеристику и обычно устойчив; IIR использует обратную связь и может быть неустойчив"
+    ],
+    "correctIndex": 3,
+    "explanation": "FIR проще гарантировать устойчивость и линейную фазу."
+  },
+  {
+    "id": "cos-f-02",
+    "topics": [
+      "cos-filters-convolution"
+    ],
+    "question": "Что такое свёртка в ЦОС?",
+    "options": [
+      "Операция, описывающая выход LTI-системы как сумму произведений входа и импульсной характеристики",
+      "Сортировка массива",
+      "Сжатие данных",
+      "Преобразование Фурье"
+    ],
+    "correctIndex": 0,
+    "explanation": "Для LTI y[n] = x[n] * h[n]."
+  },
+  {
+    "id": "cos-i-01",
+    "topics": [
+      "cos-interview-practice"
+    ],
+    "question": "Что проверить первым при странном спектре сигнала?",
+    "options": [
+      "Имя файла",
+      "Версию Python",
+      "Цвет графика",
+      "Частоту дискретизации, единицы, окно, DC/тренд и наличие алиасинга"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ошибки Fs/окон/масштаба часто дают неверный спектр."
+  },
+  {
+    "id": "kpo-l-01",
+    "topics": [
+      "kpo-lifecycle-requirements"
+    ],
+    "question": "Что такое требования к ПО?",
+    "options": [
+      "Список библиотек",
+      "Только код",
+      "Формализованные ожидания/ограничения к системе: функциональные и нефункциональные",
+      "Только тесты"
+    ],
+    "correctIndex": 2,
+    "explanation": "Требования описывают что и с какими ограничениями должна делать система."
+  },
+  {
+    "id": "kpo-l-02",
+    "topics": [
+      "kpo-lifecycle-requirements"
+    ],
+    "question": "Зачем нужна трассируемость требований?",
+    "options": [
+      "Связать требования с дизайном, кодом и тестами, контролируя покрытие и изменения",
+      "Заменить документацию",
+      "Ускорить компиляцию",
+      "Уменьшить размер репозитория"
+    ],
+    "correctIndex": 0,
+    "explanation": "Traceability помогает понимать влияние изменений."
+  },
+  {
+    "id": "kpo-d-01",
+    "topics": [
+      "kpo-design-testing"
+    ],
+    "question": "Что такое V&V?",
+    "options": [
+      "Версионирование и валидация паролей",
+      "Два вида компиляции",
+      "Verification (сделано по спецификации) и Validation (сделано то, что нужно пользователю)",
+      "Только unit tests"
+    ],
+    "correctIndex": 2,
+    "explanation": "Verification — правильно ли построили, Validation — правильную ли вещь построили."
+  },
+  {
+    "id": "kpo-d-02",
+    "topics": [
+      "kpo-design-testing"
+    ],
+    "question": "Чем unit-тест отличается от интеграционного?",
+    "options": [
+      "Интеграционный быстрее всегда",
+      "Разницы нет",
+      "Unit проверяет маленькую часть изолированно, интеграционный — взаимодействие компонентов",
+      "Unit требует БД всегда"
+    ],
+    "correctIndex": 2,
+    "explanation": "Уровни тестов дополняют друг друга."
+  },
+  {
+    "id": "kpo-c-01",
+    "topics": [
+      "kpo-config-docs"
+    ],
+    "question": "Что такое управление конфигурацией ПО?",
+    "options": [
+      "Только git pull",
+      "Контроль версий артефактов, изменений, сборок и окружений",
+      "Мониторинг сервера",
+      "Только настройка IDE"
+    ],
+    "correctIndex": 1,
+    "explanation": "SCM включает версии, ветки, релизы, сборки, конфиги."
+  },
+  {
+    "id": "kpo-c-02",
+    "topics": [
+      "kpo-config-docs"
+    ],
+    "question": "Зачем нужен SemVer?",
+    "options": [
+      "Нумеровать коммиты",
+      "Шифровать релизы",
+      "Ускорять CI",
+      "Давать понятную семантику версий MAJOR.MINOR.PATCH и совместимости"
+    ],
+    "correctIndex": 3,
+    "explanation": "SemVer помогает управлять ожиданиями по изменениям."
+  },
+  {
+    "id": "povs-s-01",
+    "topics": [
+      "povs-stm32-gpio-timers"
+    ],
+    "question": "Почему перед настройкой GPIO нужно включить тактирование порта?",
+    "options": [
+      "Чтобы включить UART",
+      "Это нужно только для ADC",
+      "Для очистки Flash",
+      "Периферия не работает без включённого clock в RCC"
+    ],
+    "correctIndex": 3,
+    "explanation": "Сначала RCC, потом конфигурация регистров периферии."
+  },
+  {
+    "id": "povs-s-02",
+    "topics": [
+      "povs-stm32-gpio-timers"
+    ],
+    "question": "Что такое прерывание NVIC?",
+    "options": [
+      "Механизм Cortex-M для обработки событий периферии с приоритетами",
+      "Режим DMA",
+      "Тип UART",
+      "Таймер"
+    ],
+    "correctIndex": 0,
+    "explanation": "NVIC управляет приоритетами и запуском ISR."
+  },
+  {
+    "id": "povs-u-01",
+    "topics": [
+      "povs-uart-adc-dma"
+    ],
+    "question": "Зачем DMA в связке с ADC/UART?",
+    "options": [
+      "Увеличить напряжение",
+      "Настроить GPIO mode",
+      "Заменить тактирование",
+      "Передавать данные без постоянной нагрузки на CPU"
+    ],
+    "correctIndex": 3,
+    "explanation": "DMA разгружает CPU при регулярных передачах."
+  },
+  {
+    "id": "povs-u-02",
+    "topics": [
+      "povs-uart-adc-dma"
+    ],
+    "question": "Какие параметры должны совпадать на двух сторонах UART?",
+    "options": [
+      "Скорость (baud), формат кадра, биты данных/паритет/стоп-биты",
+      "Только цвет проводов",
+      "Имя проекта",
+      "Только питание"
+    ],
+    "correctIndex": 0,
+    "explanation": "Несовпадение настроек приводит к мусору в данных."
+  },
+  {
+    "id": "povs-p-01",
+    "topics": [
+      "povs-practice-interview"
+    ],
+    "question": "Что должно быть в отчёте по лабораторной ПОВС?",
+    "options": [
+      "Цель, схема/настройки, код/фрагменты, результаты измерений, выводы и ответы на вопросы",
+      "Только скриншот",
+      "Только код без пояснений",
+      "Только название"
+    ],
+    "correctIndex": 0,
+    "explanation": "Отчёт должен позволять воспроизвести и проверить работу."
+  },
+  {
+    "id": "oop-b-01",
+    "topics": [
+      "oop-basics"
+    ],
+    "question": "Что такое инкапсуляция?",
+    "options": [
+      "Сокрытие внутреннего состояния и доступ через контролируемый интерфейс",
+      "Сортировка объектов",
+      "Наследование классов",
+      "Создание потоков"
+    ],
+    "correctIndex": 0,
+    "explanation": "Инкапсуляция защищает инварианты объекта."
+  },
+  {
+    "id": "oop-b-02",
+    "topics": [
+      "oop-basics"
+    ],
+    "question": "Чем класс отличается от объекта?",
+    "options": [
+      "Класс существует только в runtime",
+      "Разницы нет",
+      "Класс — шаблон/тип, объект — конкретный экземпляр",
+      "Объект — это интерфейс"
+    ],
+    "correctIndex": 2,
+    "explanation": "Объект создаётся по классу."
+  },
+  {
+    "id": "oop-p-01",
+    "topics": [
+      "oop-inheritance-polymorphism"
+    ],
+    "question": "Что такое полиморфизм?",
+    "options": [
+      "Возможность работать с объектами разных типов через общий интерфейс",
+      "Тип БД",
+      "Копирование кода",
+      "Скрытие файлов"
+    ],
+    "correctIndex": 0,
+    "explanation": "Обычно проявляется через виртуальные методы/интерфейсы."
+  },
+  {
+    "id": "oop-p-02",
+    "topics": [
+      "oop-inheritance-polymorphism"
+    ],
+    "question": "Когда предпочесть композицию наследованию?",
+    "options": [
+      "Только в C",
+      "Никогда",
+      "Всегда",
+      "Когда нужна гибкая сборка поведения и нет отношения is-a"
+    ],
+    "correctIndex": 3,
+    "explanation": "Композиция обычно уменьшает жёсткую связность."
+  },
+  {
+    "id": "oop-s-01",
+    "topics": [
+      "oop-solid-interview"
+    ],
+    "question": "Что означает S в SOLID?",
+    "options": [
+      "Secure Socket",
+      "Simple Syntax",
+      "Single Responsibility Principle — одна причина для изменения",
+      "Static State"
+    ],
+    "correctIndex": 2,
+    "explanation": "Класс/модуль должен иметь одну ответственность."
+  },
+  {
+    "id": "oop-s-02",
+    "topics": [
+      "oop-solid-interview"
+    ],
+    "question": "Что означает DIP?",
+    "options": [
+      "Direct Interface Pattern",
+      "Dynamic IP",
+      "Data In Process",
+      "Dependency Inversion Principle — зависеть от абстракций, а не от конкретных реализаций"
+    ],
+    "correctIndex": 3,
+    "explanation": "Высокоуровневый код зависит от интерфейсов."
+  },
+  {
+    "id": "tv-p-01",
+    "topics": [
+      "tvims-probability"
+    ],
+    "question": "Что такое условная вероятность P(A|B)?",
+    "options": [
+      "Вероятность B без A",
+      "Всегда 1",
+      "Вероятность A при условии, что B произошло",
+      "Сумма вероятностей"
+    ],
+    "correctIndex": 2,
+    "explanation": "P(A|B)=P(A∩B)/P(B)."
+  },
+  {
+    "id": "tv-p-02",
+    "topics": [
+      "tvims-probability"
+    ],
+    "question": "Для чего используется формула Байеса?",
+    "options": [
+      "Пересчитать вероятность гипотезы с учётом нового наблюдения",
+      "Сортировать выборку",
+      "Посчитать среднее",
+      "Найти моду"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bayes обновляет априорную вероятность до апостериорной."
+  },
+  {
+    "id": "tv-s-01",
+    "topics": [
+      "tvims-statistics"
+    ],
+    "question": "Что показывает математическое ожидание?",
+    "options": [
+      "Среднее значение случайной величины в долгосрочном смысле",
+      "Вероятность ошибки",
+      "Разброс данных",
+      "Максимум выборки"
+    ],
+    "correctIndex": 0,
+    "explanation": "E[X] — центр распределения."
+  },
+  {
+    "id": "tv-s-02",
+    "topics": [
+      "tvims-statistics"
+    ],
+    "question": "Что такое дисперсия?",
+    "options": [
+      "Размер выборки",
+      "Мера разброса значений вокруг среднего",
+      "Медиана",
+      "Среднее значение"
+    ],
+    "correctIndex": 1,
+    "explanation": "Var(X)=E[(X-E[X])^2]."
+  },
+  {
+    "id": "tv-i-01",
+    "topics": [
+      "tvims-interview"
+    ],
+    "question": "Какое распределение подходит для числа успехов в n независимых испытаниях?",
+    "options": [
+      "Poisson для любых n",
+      "Uniform",
+      "Normal всегда",
+      "Binomial"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bernoulli — одно испытание, Binomial — n испытаний."
+  },
+  {
+    "id": "ks-o-01",
+    "topics": [
+      "ksis-osi-tcpip"
+    ],
+    "question": "Сколько уровней в модели OSI?",
+    "options": [
+      "4",
+      "5",
+      "7",
+      "3"
+    ],
+    "correctIndex": 2,
+    "explanation": "OSI: physical,data link,network,transport,session,presentation,application."
+  },
+  {
+    "id": "ks-o-02",
+    "topics": [
+      "ksis-osi-tcpip"
+    ],
+    "question": "Зачем нужен ARP?",
+    "options": [
+      "Узнать MAC-адрес по IPv4-адресу в локальной сети",
+      "Шифровать трафик",
+      "Назначить IP",
+      "Узнать домен по IP"
+    ],
+    "correctIndex": 0,
+    "explanation": "ARP работает на стыке L2/L3 в IPv4-сетях."
+  },
+  {
+    "id": "ks-p-01",
+    "topics": [
+      "ksis-protocols-routing"
+    ],
+    "question": "Чем TCP отличается от UDP?",
+    "options": [
+      "TCP без соединения",
+      "UDP надёжнее TCP",
+      "TCP надёжный и с соединением, UDP быстрее но без гарантии доставки/порядка",
+      "Разницы нет"
+    ],
+    "correctIndex": 2,
+    "explanation": "Выбор зависит от задачи."
+  },
+  {
+    "id": "ks-p-02",
+    "topics": [
+      "ksis-protocols-routing"
+    ],
+    "question": "Что делает NAT?",
+    "options": [
+      "Проверяет пароль",
+      "Назначает VLAN",
+      "Преобразует адреса (часто private<->public) при выходе в другую сеть",
+      "Шифрует диск"
+    ],
+    "correctIndex": 2,
+    "explanation": "NAT/PAT часто используется для доступа в интернет."
+  },
+  {
+    "id": "ks-i-01",
+    "topics": [
+      "ksis-interview"
+    ],
+    "question": "С чего начать диагностику “нет интернета”?",
+    "options": [
+      "Удалить браузер",
+      "Проверить IP/шлюз/DNS, затем ping/traceroute/nslookup",
+      "Сразу переустанавливать ОС",
+      "Менять кабель без проверки"
+    ],
+    "correctIndex": 1,
+    "explanation": "Идти по уровням: локально -> шлюз -> DNS -> маршрут."
+  },
+  {
+    "id": "vt-a-01",
+    "topics": [
+      "vt-architecture"
+    ],
+    "question": "В чём идея архитектуры фон Неймана?",
+    "options": [
+      "Данные и команды физически разделены навсегда",
+      "Данные и команды хранятся в одной памяти и проходят через общий канал",
+      "Только GPU",
+      "Нет регистров"
+    ],
+    "correctIndex": 1,
+    "explanation": "Фон Нейман: единая память для кода и данных."
+  },
+  {
+    "id": "vt-m-01",
+    "topics": [
+      "vt-memory-bus"
+    ],
+    "question": "Зачем нужен кэш CPU?",
+    "options": [
+      "Увеличить размер HDD",
+      "Для сети",
+      "Уменьшить задержку доступа к часто используемым данным/командам",
+      "Заменить RAM полностью"
+    ],
+    "correctIndex": 2,
+    "explanation": "Кэш использует локальность обращений."
+  },
+  {
+    "id": "vt-i-01",
+    "topics": [
+      "vt-interview"
+    ],
+    "question": "Что такое дополнительный код?",
+    "options": [
+      "Кодировка текста",
+      "Тип шины",
+      "Представление знаковых целых, удобное для сложения/вычитания в одном АЛУ",
+      "Формат файла"
+    ],
+    "correctIndex": 2,
+    "explanation": "В дополнительном коде вычитание сводится к сложению."
+  },
+  {
+    "id": "kt-it-01",
+    "topics": [
+      "kt-information-theory"
+    ],
+    "question": "Что измеряет энтропия Шеннона?",
+    "options": [
+      "Скорость CPU",
+      "Напряжение",
+      "Среднюю неопределённость/количество информации сообщения",
+      "Размер экрана"
+    ],
+    "correctIndex": 2,
+    "explanation": "Чем менее предсказуем источник, тем выше энтропия."
+  },
+  {
+    "id": "kt-c-01",
+    "topics": [
+      "kt-coding-compression"
+    ],
+    "question": "Почему код Хаффмана префиксный?",
+    "options": [
+      "Он только для изображений",
+      "Он использует фиксированную длину",
+      "Ни один код символа не является началом другого, поэтому декодирование однозначно",
+      "Он всегда хуже RLE"
+    ],
+    "correctIndex": 2,
+    "explanation": "Префиксное свойство даёт однозначный разбор."
+  },
+  {
+    "id": "kt-i-01",
+    "topics": [
+      "kt-interview"
+    ],
+    "question": "Что проверяет CRC?",
+    "options": [
+      "Тип кодировки UTF-8",
+      "Целостность данных по контрольному остатку",
+      "Пароль пользователя",
+      "Скорость сети"
+    ],
+    "correctIndex": 1,
+    "explanation": "CRC обнаруживает ошибки передачи/хранения."
+  },
+  {
+    "id": "ibg-b-01",
+    "topics": [
+      "ibg-basics"
+    ],
+    "question": "Что означает CIA triad?",
+    "options": [
+      "Cache, Index, Array",
+      "Confidentiality, Integrity, Availability",
+      "Code, Input, API",
+      "CPU, IO, Auth"
+    ],
+    "correctIndex": 1,
+    "explanation": "Базовая модель целей ИБ."
+  },
+  {
+    "id": "ibg-t-01",
+    "topics": [
+      "ibg-threats-defense"
+    ],
+    "question": "Что такое фишинг?",
+    "options": [
+      "Антивирус",
+      "Бэкап",
+      "Социальная инженерия с обманом пользователя для кражи данных/доступа",
+      "Тип шифрования"
+    ],
+    "correctIndex": 2,
+    "explanation": "Фишинг часто маскируется под легитимные сообщения/сайты."
+  },
+  {
+    "id": "ibg-i-01",
+    "topics": [
+      "ibg-interview"
+    ],
+    "question": "Почему MFA лучше пароля одного фактора?",
+    "options": [
+      "MFA заменяет шифрование",
+      "MFA не требует пароля никогда",
+      "Компрометация одного фактора не даёт полный доступ",
+      "MFA быстрее всегда"
+    ],
+    "correctIndex": 2,
+    "explanation": "Несколько факторов повышают устойчивость."
+  },
+  {
+    "id": "rp-b-01",
+    "topics": [
+      "rpodmp-basics"
+    ],
+    "question": "Почему важно учитывать lifecycle мобильного приложения?",
+    "options": [
+      "Lifecycle нужен только для iOS",
+      "Это не важно",
+      "Это про базы данных",
+      "Компоненты могут пересоздаваться системой, нужно сохранять состояние и ресурсы"
+    ],
+    "correctIndex": 3,
+    "explanation": "Поворот экрана/фон/kill процесса влияют на состояние."
+  },
+  {
+    "id": "rp-a-01",
+    "topics": [
+      "rpodmp-architecture"
+    ],
+    "question": "Зачем нужен слой Repository в мобильной архитектуре?",
+    "options": [
+      "Рисовать UI",
+      "Абстрагировать источники данных (API/БД/кэш) от UI/бизнес-логики",
+      "Шифровать APK",
+      "Компилировать код"
+    ],
+    "correctIndex": 1,
+    "explanation": "Repository упрощает тестирование и замену источников."
+  },
+  {
+    "id": "rp-i-01",
+    "topics": [
+      "rpodmp-interview"
+    ],
+    "question": "Что важно для фоновой работы в мобильном приложении?",
+    "options": [
+      "Не обрабатывать сеть",
+      "Ограничения ОС по батарее/фону, правильные API и обработка ретраев",
+      "Игнорировать Doze",
+      "Всегда держать вечный сервис"
+    ],
+    "correctIndex": 1,
+    "explanation": "Мобильные ОС ограничивают фон для экономии ресурсов."
+  },
+  {
+    "id": "ads-c-01",
+    "topics": [
+      "ads-complexity-basics"
+    ],
+    "question": "Что означает O(n log n)?",
+    "options": [
+      "Верхняя оценка роста времени: алгоритм растёт не быстрее чем n*log n с константой",
+      "Точное время в секундах",
+      "Алгоритм всегда быстрее O(n)",
+      "Использование памяти только n"
+    ],
+    "correctIndex": 0,
+    "explanation": "Big-O описывает асимптотический верхний рост."
+  },
+  {
+    "id": "ads-c-02",
+    "topics": [
+      "ads-complexity-basics"
+    ],
+    "question": "Средняя сложность поиска в хеш-таблице?",
+    "options": [
+      "O(n log n)",
+      "O(1) в среднем",
+      "O(log n) всегда",
+      "O(n^2)"
+    ],
+    "correctIndex": 1,
+    "explanation": "При хорошей хеш-функции доступ в среднем O(1), в худшем O(n)."
+  },
+  {
+    "id": "ads-s-01",
+    "topics": [
+      "ads-sorting-search"
+    ],
+    "question": "Какая сортировка стабильная и гарантирует O(n log n)?",
+    "options": [
+      "Merge sort",
+      "Quick sort",
+      "Heap sort",
+      "Selection sort"
+    ],
+    "correctIndex": 0,
+    "explanation": "Merge sort стабильна и имеет O(n log n) в худшем случае."
+  },
+  {
+    "id": "ads-s-02",
+    "topics": [
+      "ads-sorting-search"
+    ],
+    "question": "Когда применим бинарный поиск?",
+    "options": [
+      "Только для графов",
+      "Когда данные отсортированы/монотонны по условию",
+      "Только для строк",
+      "Всегда для любого массива"
+    ],
+    "correctIndex": 1,
+    "explanation": "Бинарный поиск требует монотонности/сортировки."
+  },
+  {
+    "id": "ads-g-01",
+    "topics": [
+      "ads-graphs-dp"
+    ],
+    "question": "Когда BFS находит кратчайший путь?",
+    "options": [
+      "В графе с отрицательными весами",
+      "В невзвешенном графе (по числу рёбер)",
+      "Всегда в любом графе",
+      "Только в дереве"
+    ],
+    "correctIndex": 1,
+    "explanation": "BFS обходит по уровням, поэтому минимизирует число рёбер."
+  },
+  {
+    "id": "ads-g-02",
+    "topics": [
+      "ads-graphs-dp"
+    ],
+    "question": "Что такое динамическое программирование?",
+    "options": [
+      "Случайный поиск",
+      "Тип БД",
+      "Метод решения задач через подзадачи с сохранением результатов (overlapping subproblems + optimal substructure)",
+      "Сортировка массива"
+    ],
+    "correctIndex": 2,
+    "explanation": "DP избегает повторных вычислений."
+  },
+  {
+    "id": "ads-i-01",
+    "topics": [
+      "ads-interview"
+    ],
+    "question": "Как выбрать структуру данных для задачи?",
+    "options": [
+      "Всегда HashMap",
+      "Всегда массив",
+      "По популярности",
+      "По требуемым операциям, их частоте и ограничениям по памяти/времени"
+    ],
+    "correctIndex": 3,
+    "explanation": "Выбор определяется операциями и сложностями."
+  },
+  {
+    "id": "redis-d-01",
+    "topics": [
+      "redis-data-types"
+    ],
+    "question": "Для чего в Redis часто используют ZSET?",
+    "options": [
+      "Для SQL join",
+      "Для хранения бинарных логов",
+      "Для рейтингов/лидербордов с сортировкой по score",
+      "Для репликации"
+    ],
+    "correctIndex": 2,
+    "explanation": "ZSET хранит уникальные элементы с score и сортировкой."
+  },
+  {
+    "id": "redis-d-02",
+    "topics": [
+      "redis-data-types"
+    ],
+    "question": "Что делает команда EXPIRE?",
+    "options": [
+      "Удаляет всю базу",
+      "Сжимает значение",
+      "Делает бэкап",
+      "Задаёт TTL ключа"
+    ],
+    "correctIndex": 3,
+    "explanation": "После TTL ключ истекает."
+  },
+  {
+    "id": "redis-p-01",
+    "topics": [
+      "redis-persistence-replication"
+    ],
+    "question": "Чем AOF отличается от RDB?",
+    "options": [
+      "AOF журналирует операции (лучше восстановление по времени), RDB делает снапшоты",
+      "AOF только для строк",
+      "Разницы нет",
+      "RDB хранит команды, AOF снимки"
+    ],
+    "correctIndex": 0,
+    "explanation": "RDB компактнее/быстрее старт, AOF точнее по последним изменениям."
+  },
+  {
+    "id": "redis-p-02",
+    "topics": [
+      "redis-persistence-replication"
+    ],
+    "question": "Что такое eviction policy в Redis?",
+    "options": [
+      "Тип репликации",
+      "Политика паролей",
+      "Правило удаления/вытеснения ключей при нехватке памяти под maxmemory",
+      "Формат дампа"
+    ],
+    "correctIndex": 2,
+    "explanation": "Например allkeys-lru/volatile-ttl/noeviction."
+  },
+  {
+    "id": "redis-i-01",
+    "topics": [
+      "redis-interview"
+    ],
+    "question": "Что такое cache stampede?",
+    "options": [
+      "Удаление всех ключей",
+      "Репликация на slave",
+      "Массовая одновременная перегенерация кэша после истечения горячего ключа",
+      "Сжатие памяти"
+    ],
+    "correctIndex": 2,
+    "explanation": "Решают lock/jitter/soft TTL."
+  },
+  {
+    "id": "nosql-t-01",
+    "topics": [
+      "nosql-types-cap"
+    ],
+    "question": "Что утверждает CAP?",
+    "options": [
+      "Что ACID невозможен",
+      "При сетевом разделении нельзя одновременно полностью обеспечить Consistency и Availability",
+      "Что база всегда быстрая",
+      "Что SQL лучше NoSQL"
+    ],
+    "correctIndex": 1,
+    "explanation": "В partitioned системе выбирают компромисс C или A."
+  },
+  {
+    "id": "nosql-t-02",
+    "topics": [
+      "nosql-types-cap"
+    ],
+    "question": "Когда документная БД удобнее реляционной?",
+    "options": [
+      "Никогда",
+      "Когда нужны сложные транзакции на всё всегда",
+      "Когда нужен только CSV",
+      "Когда данные естественно хранить как гибкие JSON-документы с разной структурой"
+    ],
+    "correctIndex": 3,
+    "explanation": "Document DB удобна для гибкой схемы и вложенных данных."
+  },
+  {
+    "id": "mongo-b-01",
+    "topics": [
+      "mongodb-basics"
+    ],
+    "question": "Что такое aggregation pipeline в MongoDB?",
+    "options": [
+      "Бэкап",
+      "Тип индекса",
+      "Репликация данных",
+      "Последовательность стадий обработки документов (// и т.д.)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pipeline обрабатывает документы по стадиям."
+  },
+  {
+    "id": "mongo-b-02",
+    "topics": [
+      "mongodb-basics"
+    ],
+    "question": "Зачем в MongoDB нужны индексы?",
+    "options": [
+      "Для удаления коллекций",
+      "Ускорять поиск/сортировку ценой памяти и стоимости записи",
+      "Для шифрования",
+      "Только для красоты"
+    ],
+    "correctIndex": 1,
+    "explanation": "Индексы ускоряют read-запросы, но замедляют write."
+  },
+  {
+    "id": "nosql-i-01",
+    "topics": [
+      "nosql-interview"
+    ],
+    "question": "Чем embed отличается от reference в MongoDB?",
+    "options": [
+      "Reference только для массивов",
+      "Embed только для SQL",
+      "Разницы нет",
+      "Embed хранит вложенные данные внутри документа, reference хранит ссылку/id на другой документ"
+    ],
+    "correctIndex": 3,
+    "explanation": "Embed удобен для чтения вместе, reference для больших/общих сущностей."
+  },
+  {
+    "id": "mysql-b-01",
+    "topics": [
+      "mysql-basics-engines"
+    ],
+    "question": "Почему в MySQL обычно выбирают InnoDB?",
+    "options": [
+      "Она не поддерживает индексы",
+      "Она только для логов",
+      "Поддерживает транзакции, FK, row-level locking, crash recovery",
+      "MyISAM новее"
+    ],
+    "correctIndex": 2,
+    "explanation": "InnoDB — движок по умолчанию для большинства OLTP задач."
+  },
+  {
+    "id": "mysql-r-01",
+    "topics": [
+      "mysql-indexes-replication"
+    ],
+    "question": "Что такое leftmost prefix в составном индексе?",
+    "options": [
+      "Индекс работает только справа налево",
+      "Индекс можно эффективно использовать начиная с левого столбца ключа",
+      "Это про репликацию",
+      "Можно использовать только последний столбец"
+    ],
+    "correctIndex": 1,
+    "explanation": "Для индекса (a,b,c) запросы по a или a,b используют индекс."
+  },
+  {
+    "id": "mysql-i-01",
+    "topics": [
+      "mysql-interview"
+    ],
+    "question": "Что хранит binlog в MySQL?",
+    "options": [
+      "HTML страницы",
+      "Только ошибки",
+      "События изменений данных, используемые для репликации/восстановления",
+      "Только пароли"
+    ],
+    "correctIndex": 2,
+    "explanation": "Binary log важен для replication и point-in-time recovery."
+  },
+  {
+    "id": "mssql-b-01",
+    "topics": [
+      "mssql-basics-tsql"
+    ],
+    "question": "Чем VIEW отличается от TABLE?",
+    "options": [
+      "Разницы нет",
+      "VIEW — сохранённый запрос/виртуальное представление, TABLE хранит данные",
+      "VIEW всегда быстрее таблицы",
+      "TABLE нельзя индексировать"
+    ],
+    "correctIndex": 1,
+    "explanation": "View упрощает доступ и инкапсулирует запрос."
+  },
+  {
+    "id": "mssql-m-01",
+    "topics": [
+      "mssql-indexes-maintenance"
+    ],
+    "question": "Чем clustered index отличается от nonclustered?",
+    "options": [
+      "Clustered определяет физический/логический порядок хранения строк таблицы, nonclustered — отдельная структура со ссылкой",
+      "Nonclustered один на таблицу",
+      "Разницы нет",
+      "Clustered не влияет на поиск"
+    ],
+    "correctIndex": 0,
+    "explanation": "В SQL Server обычно один clustered index на таблицу."
+  },
+  {
+    "id": "mssql-i-01",
+    "topics": [
+      "mssql-interview"
+    ],
+    "question": "Что такое deadlock в SQL Server?",
+    "options": [
+      "Отсутствие индекса",
+      "Ошибка сети",
+      "Медленный запрос",
+      "Взаимная блокировка, когда сессии ждут ресурсы друг друга"
+    ],
+    "correctIndex": 3,
+    "explanation": "SQL Server обычно завершает одну транзакцию как victim."
+  },
+  {
+    "id": "byox-h-01",
+    "topics": [
+      "byox-how-to"
+    ],
+    "question": "Какой правильный подход к build-your-own-x проекту?",
+    "options": [
+      "Сначала сделать минимальный MVP, потом тестировать и итерировать",
+      "Начать с оптимизаций",
+      "Сразу копировать весь код",
+      "Не писать тесты"
+    ],
+    "correctIndex": 0,
+    "explanation": "MVP + маленькие шаги + проверки дают реальное понимание."
+  },
+  {
+    "id": "byox-s-01",
+    "topics": [
+      "byox-systems"
+    ],
+    "question": "Что вы изучаете, реализуя простой shell?",
+    "options": [
+      "Парсинг команд, процессы fork/exec, pipes/redirection, коды возврата",
+      "Только SQL",
+      "Только Dockerfile",
+      "Только CSS"
+    ],
+    "correctIndex": 0,
+    "explanation": "Shell проект учит работе процессов и IPC."
+  },
+  {
+    "id": "byox-d-01",
+    "topics": [
+      "byox-devtools"
+    ],
+    "question": "Что обычно входит в минимальный интерпретатор?",
+    "options": [
+      "Лексер/парсер, AST, вычисление выражений, окружение переменных",
+      "Только сеть",
+      "Только БД",
+      "Только UI"
+    ],
+    "correctIndex": 0,
+    "explanation": "Интерпретатор проходит путь от текста до выполнения."
+  },
+  {
+    "id": "byox-i-01",
+    "topics": [
+      "byox-interview"
+    ],
+    "question": "Как лучше презентовать build-your-own-x проект на собеседовании?",
+    "options": [
+      "Говорить только о названии",
+      "Сказать что скопировали туториал",
+      "Объяснить цель, архитектуру, ключевые trade-offs, ограничения и что бы улучшили",
+      "Показать только README"
+    ],
+    "correctIndex": 2,
+    "explanation": "Важно показать понимание, а не только результат."
+  }
+]
